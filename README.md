@@ -105,6 +105,6 @@ Estimated cost: about $36 per month (EC2 ~$15, RDS ~$18, the rest a few dollars)
 |---|---|
 | 1. Repo, data split, tests, CI | Done |
 | 2. Fine-tune multilingual BERT, export to ONNX | Run 1 done (`ml/results/metrics_run1.json`); recall and size fixes pending |
-| 3. FastAPI agent, tools, React page, Docker | Done; Bedrock call not yet tested against AWS |
-| 4. AWS infrastructure | Scripts ready; not yet run |
-| 5. Deploy on merge, BERT vs LLM evaluation | Not started |
+| 3. FastAPI agent, tools, React page, Docker | Done; tested end to end with gpt-oss-20b on Bedrock |
+| 4. AWS infrastructure | Live at https://13-126-219-153.sslip.io (Mumbai) |
+| 5. Deploy on merge, BERT vs LLM evaluation | Deploy on merge working; evaluation not started |
