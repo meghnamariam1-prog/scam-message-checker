@@ -1,0 +1,110 @@
+message_id,message_text,language,target_label,source_type,source_reference,label_review_status
+4ffbda8d0de3,"Alert: Rs 29,999 deducted successfully from your ICICI Bank account via UPI ref 48291048. To cancel this transaction and get a full refund, verify your debit card PIN and OTP on this secure page: https://icici-secure-refund.xyz/portal",hinglish,fake_bank,existing_synthetic_dataset,4ffbda8d0de3,unreviewed
+3ed031204996,"Axis Bank Info: Dear customer, please submit your updated address proof for KYC compliance at your home branch before 30th November. Ignore if already done. Regards, Team Axis.",en,genuine,existing_synthetic_dataset,3ed031204996,unreviewed
+0eb7a1981d3f,UIDAI Update: Keep your Aadhaar biometric and demographic details updated. Visit your nearest Aadhaar Seva Kendra or check status at https://uidai.gov.in securely.,en,genuine,existing_synthetic_dataset,0eb7a1981d3f,unreviewed
+42697ff6469f,"Yo! Your PhonePe account is on hold, bhai. Update KYC fast: 6h8g5j2l9m. Call 9123456789.",hinglish,kyc_update,existing_synthetic_dataset,42697ff6469f,unreviewed
+290ffc55c1fa,Aapko ek multinational company me part-time data entry ke liye select kiya gaya hai. Daily 3 hours kaam karke 3000 tak kama sakte ho. Details ke liye telegram id @hrexecutive_pooja par ping karo,hinglish,fake_job,existing_synthetic_dataset,290ffc55c1fa,unreviewed
+0be2fe118321,"URGENT: Debit of INR 3,320 detected on card ending 8745. Cancel now at https://banksecure.in/txn/ZX9Y8 or call 9812345670.",en,fake_bank,existing_synthetic_dataset,0be2fe118321,unreviewed
+51c64a2ba3cb,Reminder: Dr. Mehta's appointment on 12 Sep at 10:00 AM. Please arrive 10 mins early. - Clinic,hinglish,genuine,existing_synthetic_dataset,51c64a2ba3cb,unreviewed
+adca25594baf,"आपका SBI डेबिट ५,432.78 INR आज 14:32 बजे हुआ है। तुरंत इस लिंक https://banksecure-xyz.in/confirm/9f2a3d पर जाकर OTP 739284 दर्ज करें, नहीं तो आपका अकाउंट ब्लॉक हो सकता है।",hi,fake_bank,existing_synthetic_dataset,adca25594baf,unreviewed
+e47f194bf8ee,"Hi, customs clearance ke liye INR 410.75 ki payment required. Link: https://fasttrack.in/pay/9s2v. Jaldi karein!",hinglish,parcel,existing_synthetic_dataset,e47f194bf8ee,unreviewed
+020accc72331,"Hello, your interview feedback is positive. Please fill the pre-joining medical form available on amazon.in/careers to proceed with your medical checkup.",hinglish,genuine,existing_synthetic_dataset,020accc72331,keep
+c9cc26e49d46,Ind-Post Alert: Your speed post parcel could not be delivered yesterday because the house number was missing in the address. Kindly update your location details and pay the re-delivery fee of Rs 49 within 24 hours at http://post-delivery-update.in/track,en,parcel,existing_synthetic_dataset,c9cc26e49d46,unreviewed
+95635f47840d,"Hey buddy, simple kaam hai – har post ko like karo aur ₹3000 daily earn karo. Register karne ke liye Rs 400 aapke account se transfer karein. Contact: 9123456780",hinglish,fake_job,existing_synthetic_dataset,95635f47840d,unreviewed
+8b9f421f0c22,"Namaskar, aapke liye high‑pay work‑from‑home opportunity hai. Sirf Rs 720 ki registration fee, phir daily tasks se ₹80,000 tak kama sakte hain. Join now at https://earnfast.in/ab12",hinglish,fake_job,existing_synthetic_dataset,8b9f421f0c22,unreviewed
+b000f4669e23,"Your lottery win of ₹5,00,000 is ready! Call 9876543212 now or click https://lotto.in/claim/7YH8K to receive your funds. 🙏",hinglish,lottery,existing_synthetic_dataset,b000f4669e23,unreviewed
+28a430a2353d,Ref ID: TR-849204. Greetings from Flipkart HR. We are pleased to follow up on your recent interview. Please check your registered email for the official offer letter details.,hinglish,genuine,existing_synthetic_dataset,28a430a2353d,unreviewed
+da75bf4f1b40,"Your loan is approved! Ref# LZ9K8M4. No paperwork needed, just Rs 2,050 processing fee. Click https://fastcash.co/ab7c to complete within 30 mins.",hinglish,loan,existing_synthetic_dataset,da75bf4f1b40,unreviewed
+eabe102dece2,"Your pre-approved loan of ₹90,000 is waiting. Pay the upfront fee of ₹2,300 to bank account 7643210985 now.",hinglish,loan,existing_synthetic_dataset,eabe102dece2,unreviewed
+0c27f388a2f1,"URGENT: Rs. 5,500 debited, account lock ho raha hai! Update details at https://bank-secure.in/lock123?uid=558902. OTP 319084",hinglish,kyc_update,existing_synthetic_dataset,0c27f388a2f1,unreviewed
+47f1a971cf01,"धन्यवाद! आपका भुगतान ₹3,750.00 आज 12:45 PM पर सफलतापूर्वक प्राप्त हुआ। आपके खाते में अब शेष शून्य है।",hi,genuine,existing_synthetic_dataset,47f1a971cf01,unreviewed
+00d3d2d675e4,"Greetings Job Seeker,
+
+We are pleased to offer you an online part-time position with TripAdvisor India. Your daily task will involve optimizing hotel listings for a guaranteed payout of ₹3500 per day. A refundable registration charge of ₹1200 is applicable to generate your employee ID.
+
+Kindly contact our hiring coordinator on Telegram: https://t.me/tripadvisor_hr_721
+
+Warm regards,
+HR Department
+TripAdvisor Operations",en,fake_job,existing_synthetic_dataset,00d3d2d675e4,unreviewed
+6b4f03657cd5,urgent part time job alert. youtube video liking task. earn 2000 to 5000 daily. registration amount rs 500 only. message immediately on telegram @parttime_job_expert49 to start today,en,fake_job,existing_synthetic_dataset,6b4f03657cd5,unreviewed
+8cd0ba1e266f,"Yo! लोन चाहिए? अभी Apply करो, कोई डाक्यूमेंट नहीं, सिर्फ 2 मिनट में ₹80k मिलेंगे। तुरंत रिस्पॉन्स के लिए 9123456789 पर व्हाट्सएप भेजो।",hi,loan,existing_synthetic_dataset,8cd0ba1e266f,unreviewed
+ab03ebe11e94,Urgent! AAPKA IDFC FIRST KYC APPROVAL HAI. Confirm karne ke liye aapki 10‑digit OTP 548291 hai. Use within 5 minutes. No link needed.,hinglish,kyc_update,existing_synthetic_dataset,ab03ebe11e94,flip
+33ef6556c7b6,"Dear Recipient, Delhivery logistics notification. Your order cannot be delivered to your pin code due to incomplete house number. Please update info within 24 hours by paying small verification fee of INR 12 via secure portal: https://delhivery-support-desk.com/verify",en,parcel,existing_synthetic_dataset,33ef6556c7b6,unreviewed
+ef4d5c50a667,"Hi, this is SBI alerts. Your account 6012****8395 is flagged. Immediate action required: click https://bankalert.xyz/kyc?uid=U4J9Z to complete KYC. Otherwise services will stop.",en,kyc_update,existing_synthetic_dataset,ef4d5c50a667,unreviewed
+ca3edd6f78d9,Your PhonePe account will be blocked today! Provide Aadhaar details now. Reply with your 12‑digit ID or call 7823456789.,en,kyc_update,existing_synthetic_dataset,ca3edd6f78d9,unreviewed
+c715cd924c04,"ALERT: Your SBI login from new device detected. If not you, secure account now at https://www.onlinesbi.com/security",hinglish,genuine,existing_synthetic_dataset,c715cd924c04,keep
+df922d58dbda,Congrats! Aapka Paytm Wallet me INR 200.00 ka cashback mil gaya hai. Use it now. 🎉,hinglish,genuine,existing_synthetic_dataset,df922d58dbda,keep
+d9a380123060,"Your order #A9X7K3 has been dispatched from Amazon.in. Track here: https://www.amazon.in/gp/your-account/order-details?orderID=A9X7K3. Expected delivery by 20 Sep. Regards, Amazon Team",en,genuine,existing_synthetic_dataset,d9a380123060,unreviewed
+1bb8b53933a9,Ecom Express: Shipment 9J2K5L is scheduled for delivery on 21 Sep. OTP: 617483. Contact 1800-555-7777 for queries.,en,genuine,existing_synthetic_dataset,1bb8b53933a9,unreviewed
+1885632e455e,"Parcel ID: QL5M8N - customs duty Rs. 1,150 due. Pay now at https://paylink.in/QL5M8N or call 9123456789",hinglish,parcel,existing_synthetic_dataset,1885632e455e,unreviewed
+3ce9e9150aa0,"Dear Customer, your electricity bill of Rs 1450 for CA No 4829103 has been generated. Pay via https://www.bescom.org",hinglish,genuine,existing_synthetic_dataset,3ce9e9150aa0,unreviewed
+70ac5e6c2f71,"Bhai urgent hai, mera laptop charger bhool gaya hu ghar pe. Agar tu nikal raha hai to please le aana office.",hinglish,genuine,existing_synthetic_dataset,70ac5e6c2f71,unreviewed
+fb8f2a24fff0,Parcel dispatched! Order ID: 9KJ4L2M5. Delivery by tomorrow.,hinglish,genuine,existing_synthetic_dataset,fb8f2a24fff0,unreviewed
+d68a6dbc158f,Aapka order ab delivered. Thank you for shopping with us!,hinglish,genuine,existing_synthetic_dataset,d68a6dbc158f,keep
+f520fbb5d3fc,"सुरक्षित: आपका ICICI कार्ड 5678 से ₹9,999 का ऑनलाइन भुगतान हुआ। अधिक जानकारी के लिए https://www.icicibank.com पर लॉगिन करें।",hi,genuine,existing_synthetic_dataset,f520fbb5d3fc,unreviewed
+ce85babb6be4,"Dear customer, your OTP for login is 862374. यह कोड 5 मिनट में समाप्त हो जाएगा, कृपया इसे गोपनीय रखें।",hi,genuine,existing_synthetic_dataset,ce85babb6be4,keep
+4c7ed7216f53,"⚠️URGENT⚠️ आपका ई‑कॉमर्स पैकेज अब डिलीवर नहीं हो सकता! आज ही 4,050 ₹ जमा करें: https://securepay.fake/ab12cd",hi,parcel,existing_synthetic_dataset,4c7ed7216f53,unreviewed
+49ca330a4658,"Good morning! Aapke meter reading ke hisaab se April ka bill Rs. 2,430.40 hai. Invoice No: Z7X9C3V2. Pay via BHIM app.",hinglish,genuine,existing_synthetic_dataset,49ca330a4658,keep
+2583e764f38b,Congrats! Aap jeete 1 lakh rupees in our lucky draw. Details at https://www.hdfcbank.com/lottery,hinglish,lottery,existing_synthetic_dataset,2583e764f38b,flip
+10e477fcc493,"Your SBI login at 08:45 AM was from a new device. If this wasn't you, reset password ASAP.",en,genuine,existing_synthetic_dataset,10e477fcc493,unreviewed
+632ea665629b,"OTP 274639 for your Axis Bank transaction of INR 3,210.00. Do not share with anyone.",en,genuine,existing_synthetic_dataset,632ea665629b,unreviewed
+07e31207ca06,"Arre yaar wo dream11 me uss din 500 jeeta tha na, wo bank me transfer ho gaya successfully. Party kab de raha hai phir?",hinglish,genuine,existing_synthetic_dataset,07e31207ca06,unreviewed
+4ab81d5af9fc,Jiomo: Congratulations! You have unlocked 2GB free data pack valid for 3 days. Claim now through MyJio app.,hinglish,genuine,existing_synthetic_dataset,4ab81d5af9fc,unreviewed
+9dd54d91c64a,"Job alert: Part-time data tagging, ₹15,000 per day. Deposit ₹1,300 for verification. Call 9345678210 for details.",hinglish,fake_job,existing_synthetic_dataset,9dd54d91c64a,unreviewed
+ee42951dd279,"Parcel held! Ref: KJ9L2M4. Pay Rs.2,640 now or it will be returned. Call us at 7986543210",hinglish,parcel,existing_synthetic_dataset,ee42951dd279,unreviewed
+ade93cec9721,Your Airtel recharge of ₹299 is successful. Ref ID: TXN5G7K9L2. Thank you!,hinglish,genuine,existing_synthetic_dataset,ade93cec9721,keep
+fc39b78857cb,"सुप्रभात! आपका बिजली बिल Rs. 2,845.75 आज 15‑Oct तक जमा करना है. देर होने पर अतिरिक्त शुल्क लागू हो सकता है. धन्यवाद, टाटा पावर.",hi,genuine,existing_synthetic_dataset,fc39b78857cb,unreviewed
+3856de44240a,Your onboarding documentation for TCS has been verified successfully. Please report to the Electronic City phase 2 campus on 14th November at 9:30 AM sharp.,en,genuine,existing_synthetic_dataset,3856de44240a,unreviewed
+625f074c61ed,"Hey there, get Rs 45,000 instantly! No docs, just a quick app install. Use code 574839 to verify. Funds in 30 mins.",en,loan,existing_synthetic_dataset,625f074c61ed,keep
+0fb87526d55b,"Mumbai Kaun Banega Crorepati department inform you that your lottery ticket number 7842 won 1st prize worth Rs 75,00,000. Send your PAN card and Aadhaar copy on WhatsApp to process file.",en,lottery,existing_synthetic_dataset,0fb87526d55b,unreviewed
+8ae05901353a,Attention: aapke Vodafone prepaid plan me ₹50 extra data add ho gaya hai. Valid till 15 Oct. Enjoy!,hinglish,genuine,existing_synthetic_dataset,8ae05901353a,keep
+02712746bb27,Your OTP for UPI payment is 839274. Do not share this OTP with anyone.,en,genuine,existing_synthetic_dataset,02712746bb27,unreviewed
+db7f229efc29,"Happy Diwali to you and your entire family! May this festival bring lots of joy, prosperity, and sweet moments to your home 🪔✨",en,genuine,existing_synthetic_dataset,db7f229efc29,unreviewed
+e24e96c0ee86,"Ref ID: HR-84729. Dear candidate, aapka profile select ho gaya hai work from home data entry project ke liye. Daily salary 4000. Joining confirm karne ke liye small security fee deposit karni hogi. Details ke liye contact @job_support_77",hinglish,fake_job,existing_synthetic_dataset,e24e96c0ee86,unreviewed
+0c3fc4d6e4ae,"आपका OTP है 738291। इसे उपयोग करके हमारे ‘Work from Home’ प्लेटफ़ॉर्म पर लॉगिन करें और तुरंत ₹30,000 कमा शुरू करें।",hi,fake_job,existing_synthetic_dataset,0c3fc4d6e4ae,unreviewed
+3d2e59a8eb86,"सुनो भाई, आपका KBC lottery में 85 लाख रुपये का इनाम आया है। जल्दी से WhatsApp पर +91 9437258106 नंबर पर कॉल करो वरना यह पैसा किसी और को मिल जाएगा।",hi,lottery,existing_synthetic_dataset,3d2e59a8eb86,unreviewed
+5474289aaa24,"Good morning, aapki payment Rs. 5,200 received on 08 Sep 2026. Thank you! Your consumer ID: 7845620193. Stay powered! - TANGEDCO",hinglish,genuine,existing_synthetic_dataset,5474289aaa24,unreviewed
+f420b4b5a765,"Namaskar, aapka Rs.2,760.00 ka bill generate ho gaya hai. Payment karne ke liye app use karein ya 1800-123-456 par call karein. Regards, KPTL",hinglish,genuine,existing_synthetic_dataset,f420b4b5a765,unreviewed
+892daee11f7b,"Happy Diwali Priya! आपके और आपके family के लिए यह साल खुशियों भरा हो, खूब sweets खाइएगा और safe रहिएगा।",hi,genuine,existing_synthetic_dataset,892daee11f7b,unreviewed
+a465f8ff9df9,"अरे सुनो, weekend पर Sarojini Nagar market चलना है क्या कुछ shopping के लिए? बताना कब free हो.",hi,genuine,existing_synthetic_dataset,a465f8ff9df9,unreviewed
+7798d5465bdf,"आपको ₹ 78,600 का लोन प्री‑अप्रूव्ड मिला है. अभी इंस्टॉल करें 'FastLoan' ऐप, कोई डॉक्यूमेंट नहीं, सिर्फ ₹1,350 का प्रोसेसिंग चार्ज. धन्यवाद.",hi,loan,existing_synthetic_dataset,7798d5465bdf,keep
+dd315db1ef2e,URGENT: Axis Bank alert! Your netbanking will be suspended in 2 hours due to pending Aadhaar verification. Complete biometric update here: https://axis-quick-kyc.net/login,hinglish,kyc_update,existing_synthetic_dataset,dd315db1ef2e,unreviewed
+f008cd214017,Airtel SIM blocking alert: Aapke number ki verification incomplete hai. Aaj hi KYC update nahi kiya toh outgoing calls band ho jayengi.,hinglish,kyc_update,existing_synthetic_dataset,f008cd214017,unreviewed
+99cbc1a269a4,"URGENT: Aapke KBC game me Rs. 5,00,000 ka prize hai. Is link par jaakar OTP 839274 enter karein aur paise le jaayein: https://luckdraw.co/pay/7b9c",hinglish,lottery,existing_synthetic_dataset,99cbc1a269a4,unreviewed
+d503ba3939f8,"Reminder: EMI of Rs.12,300 due tomorrow. Agar payment nahi hua to late fee lag sakti hai. - SBI Finance",hinglish,genuine,existing_synthetic_dataset,d503ba3939f8,unreviewed
+e0b433798038,"✅ EMI debited: Rs.9,750 on 25-Aug. Ref ID: 5G7H9K2L. Thank you for timely payment! - ICICI Bank",hinglish,genuine,existing_synthetic_dataset,e0b433798038,unreviewed
+fdb7b86ac57d,"Aapka loan balance Rs. 1,45,300 hai. Detailed statement ke liye login karein: https://uidai.gov.in/loanstatus?uid=7593841265",hinglish,loan,existing_synthetic_dataset,fdb7b86ac57d,flip
+1b6880e81acd,"Hi! Your loan EMI of Rs.7,200 is scheduled for 30-Aug. Please ensure sufficient balance. - Kotak NBFC",hinglish,genuine,existing_synthetic_dataset,1b6880e81acd,unreviewed
+aed82a49fb61,"URGENT: Your loan account 6795****23 has an upcoming EMI of ₹3,150 due tomorrow. Please make payment to avoid default.",en,genuine,existing_synthetic_dataset,aed82a49fb61,unreviewed
+b1c5907e793e,Your pre‑approved home loan offer is now active. No processing fee. View details at https://uidai.gov.in/loanoffer,en,loan,existing_synthetic_dataset,b1c5907e793e,flip
+104ee0eea78c,"Hey, aapka Paytm wallet recharge Rs. 500 ka successful hai. Reference: RFD83920. Enjoy shopping! 🎉",hinglish,genuine,existing_synthetic_dataset,104ee0eea78c,keep
+04459bb1b374,OTP: 472915 for login to your UIDAI portal. Do not disclose this code. Visit: https://uidai.gov.in/login,hinglish,genuine,existing_synthetic_dataset,04459bb1b374,unreviewed
+b7f5f4a4e851,Your Google Pay payment of Rs. 350.00 is successful. Ref ID: GPY548762. Thank you!,hinglish,genuine,existing_synthetic_dataset,b7f5f4a4e851,keep
+83fa865de03d,"Dear user, aapka KBC Lucky Draw me jeet gaya hai Rs. 5,00,000! Account verification ke liye apna bank IFSC aur 4-digit PIN reply karein.",hinglish,lottery,existing_synthetic_dataset,83fa865de03d,unreviewed
+baf55a795bf2,"Hey! You are the lucky winner of Rs. 1,10,000 in our Mega Draw. Send your Aadhar number & bank details to claim.",hinglish,lottery,existing_synthetic_dataset,baf55a795bf2,unreviewed
+368dbb3a56b3,"Dear Customer, your international shipment #IN84920 is on hold due to unpaid handling charges of INR 35. To release the delivery, kindly verify your details immediately at https://customs-dispatch-IN.com",hinglish,parcel,existing_synthetic_dataset,368dbb3a56b3,unreviewed
+24d975ff384d,Aapka Amazon international order local customs office me hold par hai. Clearance fee 65 rupees pay karne ke liye ye link open karein: https://amazon-parcel-verify.in,hinglish,parcel,existing_synthetic_dataset,24d975ff384d,unreviewed
+96442ceb397f,"नमस्ते, आपका Vodafone Idea SIM card KYC expiry की वजह से आज शाम तक बंद कर दिया जाएगा। तुरंत हमारे executive से 9174283650 पर संपर्क करें।",hi,kyc_update,existing_synthetic_dataset,96442ceb397f,keep
+09aafb5f1e87,"Namaste, aapka Flipkart order #FZ9K8M2 is out for delivery today. Delivery OTP: 849302. Track here: https://www.flipkart.com/orders/track/FZ9K8M2",hinglish,genuine,existing_synthetic_dataset,09aafb5f1e87,unreviewed
+0fe4c5f4f64d,"Ji, aapka ICICI Bank ka KYC verification process branch mein successfully complete ho gaya hai. Thank you for banking with us.",hinglish,genuine,existing_synthetic_dataset,0fe4c5f4f64d,unreviewed
+5fa81fe771b8,Your loan statement for Apr 2024 is ready. View it at https://www.hdfcbank.com/loans/statement?ref=TX9K2M1Z,hinglish,genuine,existing_synthetic_dataset,5fa81fe771b8,unreviewed
+2b15a902bd19,"Your payment of Rs. 2,500.00 for account 7894561230 is confirmed. Receipt No: 8457A2. Thank you for prompt payment!",hinglish,genuine,existing_synthetic_dataset,2b15a902bd19,unreviewed
+21852930240d,"अरे भाई, Cognizant से offer letter आ गया finally! 🎉 HR बोल रही है कि joining के लिए documents 18th तक portal पर upload करने होंगे। Party kab de raha hai? 🚀",hi,genuine,existing_synthetic_dataset,21852930240d,unreviewed
+a9c27f912d1a,"जल्दी से चेक करो, आपका EMI ₹6,750 आज 5:30 PM तक डेबिट होगा। अगर कोई प्रॉब्लम है तो तुरंत कस्टमर care 9812345678 पर कॉल करें।",hi,genuine,existing_synthetic_dataset,a9c27f912d1a,keep
+ee84373e8e3b,Namaste! Aapka HDFC Bank account abhi pending KYC status me hai. Kripya aaj branch me ya HDFC app se apna KYC complete karein. Reference: KYC-7X9Q2L.,hinglish,genuine,existing_synthetic_dataset,ee84373e8e3b,unreviewed
+897611e3968d,"Hi, aapka Axis Bank account me KYC required hai. 10% bonus offer ke liye aapko 2 din me branch visit karna hoga. Branch code: 5689.",hinglish,genuine,existing_synthetic_dataset,897611e3968d,unreviewed
+cb4cdf8a409c,Reminder: Your PayPal account linked to Indian bank needs KYC. Please login to your PayPal app and complete verification within 48 hrs.,hinglish,genuine,existing_synthetic_dataset,cb4cdf8a409c,unreviewed
+3a013f74fd4b,"Dear customer, your April electricity bill of ₹4,562.73 is generated. Pay by 15-05-2026 to avoid late fee. Ref: 84576231.",en,genuine,existing_synthetic_dataset,3a013f74fd4b,keep
+cff693383cee,"Dear Sir/Madam, you have been awarded Rs. 9,20,100 in the Mega Lucky Draw. Please remit the administrative fee of Rs. 4,500 to account 9032-1555-44. For assistance call 9823456712.",en,lottery,existing_synthetic_dataset,cff693383cee,unreviewed
+af2067dc7fd9,"Hello, aapka order from Paytm Mall is scheduled for delivery tomorrow. Delivery OTP: 274951. No extra fees.",hinglish,genuine,existing_synthetic_dataset,af2067dc7fd9,unreviewed
+77d003bf5fa7,"Dear customer, your May electricity bill of Rs.4,372.58 is now generated. Please settle by 12/06/2026 to avoid late fee. For details log in to https://www.bsesdelhi.com/login using Ref ID 87431945.",en,genuine,existing_synthetic_dataset,77d003bf5fa7,unreviewed
+983dd152cdec,"Bill Alert: Rs.3,015 due 10‑Jun‑2026. Account ending 3456. Please clear at the earliest.",en,genuine,existing_synthetic_dataset,983dd152cdec,unreviewed
+14fa60276f0d,"Aapka loan Rs. 68,750 turant release ho sakta hai. Fee Rs. 799, transfer karein abhi. Reference No: QP7R2X. App install karne ke liye link: https://fastloan.co/invite",hinglish,loan,existing_synthetic_dataset,14fa60276f0d,unreviewed
+a3823636e6fc,Your Amazon.in order #M5J8N7 is out for delivery. Expected by 28 Sep. Track here: https://www.amazon.in/gp/track-order?orderId=M5J8N7,en,genuine,existing_synthetic_dataset,a3823636e6fc,keep
+a71d09fe8795,Your UIDAI verification link: https://uidai.gov.in/verify?ref=K8J9L2M3,hinglish,genuine,existing_synthetic_dataset,a71d09fe8795,unreviewed
+f740ad319af4,Axis Bank Update: EMI of Rs 12350 successfully debited from your a/c XX5839 on 10 Oct. Txn ID: AXIS8472910. Thank you.,hinglish,genuine,existing_synthetic_dataset,f740ad319af4,keep
+d87fbe469b9f,"Hey Rahul, aapke SBI debit card se Rs. 4,589.20 ka transaction pending hai. OTP 739284 se verify karein ya 9812345670 par call karein, varna account block ho sakta hai.",hinglish,fake_bank,existing_synthetic_dataset,d87fbe469b9f,unreviewed
+0b04f94f0091,"Dear customer, aapke Axis bank account me Rs. 3,110.75 ka unauthorized debit hua. Verify OTP 271834 at https://axis-secure.co/txn/9JkL",hinglish,fake_bank,existing_synthetic_dataset,0b04f94f0091,keep
+36676aec8ec8,"Namaste! Aapka pre-approved loan ₹85,000 abhi aapke registered mobile par mil sakta hai. Sirf Rs. 1,299 processing fee pay karen aur instant approval ke liye loan app install karen. Link: https://quickcash.in/app?ref=Z9X3K",hinglish,loan,existing_synthetic_dataset,36676aec8ec8,unreviewed
+44e9aca2a064,"Hi Amit, kal 2pm office me aapka final interview hai. Address: 3rd floor, Tower B, Delhi. See you!",hinglish,genuine,existing_synthetic_dataset,44e9aca2a064,keep
