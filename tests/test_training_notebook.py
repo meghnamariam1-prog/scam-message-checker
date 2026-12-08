@@ -15,10 +15,15 @@ def _code_cells():
     return ["".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code"]
 
 
+def _python_only(src):
+    """Drop Colab shell lines (starting with '!'), which are not Python."""
+    return "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("!"))
+
+
 def _constant(name):
     """Return the literal value assigned to ``name`` in any code cell."""
     for src in _code_cells():
-        for node in ast.walk(ast.parse(src)):
+        for node in ast.walk(ast.parse(_python_only(src))):
             if isinstance(node, ast.Assign) and any(
                 isinstance(t, ast.Name) and t.id == name for t in node.targets
             ):
@@ -53,6 +58,4 @@ def test_notebook_exports_int8_onnx_and_metrics():
 
 def test_notebook_cells_parse_as_python():
     for src in _code_cells():
-        # Colab shell lines start with "!" and are not Python.
-        python_only = "\n".join(l for l in src.splitlines() if not l.lstrip().startswith("!"))
-        ast.parse(python_only)
+        ast.parse(_python_only(src))
