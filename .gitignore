@@ -21,6 +21,9 @@ checkpoints/
 credentials*
 secrets*
 
+# Local database
+*.db
+
 # Node / front end
 node_modules/
 dist/

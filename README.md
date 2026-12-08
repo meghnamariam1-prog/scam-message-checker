@@ -39,21 +39,50 @@ Model: `distilbert-base-multilingual-cased` (134M parameters).
 
 The model file is not committed to Git (see `.gitignore`); it will be stored in S3. Commit `metrics.json` to `ml/results/`.
 
-## Development
+## How a check works
+
+`POST /api/check {"text": "..."}`
+
+1. The ONNX classifier labels the original text (about 10 ms on a CPU).
+2. Phone numbers, emails, UPI IDs, PAN, Aadhaar, card and account digits are masked. Money amounts and link domains are kept.
+3. If this message was explained before, the cached explanation is reused (no LLM call).
+4. Otherwise the LLM (gpt-oss-20b on Bedrock) lists red flags, calling tools when needed:
+   - `check_url`: rule-based link check; never opens the link
+   - `lookup_reports`: how often this scam type has been checked
+   - `get_advice`: the fixed advice, so the LLM doesn't contradict it
+5. Next steps always come from fixed templates in English, Hindi or Hinglish, never from the LLM.
+6. If the LLM is off or fails, rule-based red flags are used. If the classifier and LLM disagree, or confidence is below 60%, the result is marked uncertain.
+7. Every check is stored (masked text, label, tool calls) for tracing and scam-trend counts.
+
+Other endpoints: `GET /api/health`, `GET /api/stats`.
+
+## Run locally
 
 ```bash
-pip install -r requirements-dev.txt
+uv venv --python 3.12 .venv && uv pip install --python .venv/bin/python -r requirements-dev.txt
 pytest
+
+# API with the trained model in models/run1 and the LLM off (no AWS calls):
+.venv/bin/uvicorn app.main:create_app --factory --app-dir backend --reload
 ```
 
-GitHub Actions runs the tests on every push and pull request.
+Settings (environment variables): `MODEL_DIR`, `MODEL_S3_URI`, `DATABASE_URL`, `LLM_PROVIDER` (`none` by default, `bedrock` in production), `BEDROCK_MODEL_ID`, `AWS_REGION`, `STATIC_DIR`.
+
+## Container
+
+```bash
+docker build -t scam-checker .
+docker run -p 8000:8000 -v "$PWD/models/run1:/app/model:ro" scam-checker
+```
+
+The image builds the React page and serves it with the API from one container. GitHub Actions runs the tests, builds the image and smoke-tests it on every push.
 
 ## Status
 
 | Step | State |
 |---|---|
 | 1. Repo, data split, tests, CI | Done |
-| 2. Fine-tune multilingual BERT, export to ONNX | Notebook ready; awaiting Colab run |
-| 3. FastAPI agent, tools, React page, Docker | Not started |
+| 2. Fine-tune multilingual BERT, export to ONNX | Run 1 done (`ml/results/metrics_run1.json`); recall and size fixes pending |
+| 3. FastAPI agent, tools, React page, Docker | Done; Bedrock call not yet tested against AWS |
 | 4. AWS infrastructure | Not started |
 | 5. Deploy on merge, BERT vs LLM evaluation | Not started |
