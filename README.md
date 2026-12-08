@@ -54,7 +54,13 @@ The model file is not committed to Git (see `.gitignore`); it will be stored in 
 6. If the LLM is off or fails, rule-based red flags are used. If the classifier and LLM disagree, or confidence is below 60%, the result is marked uncertain.
 7. Every check is stored (masked text, label, tool calls) for tracing and scam-trend counts.
 
-Other endpoints: `GET /api/health`, `GET /api/stats`.
+Other endpoints: `POST /api/chat` (follow-up questions about a check), `GET /api/stats`, `GET /api/health`.
+
+Each check also returns 8 named **signals** (pattern match, pressure, link, money, OTP/PIN, phone number, prize, AI review), each marked *held*, *reacted* or *skipped*, and a 5-step **scale**: Safe, Probably fine, Be careful, Likely scam, Scam.
+
+## Web app
+
+One page: a check box with examples; a verdict card with the 5-step scale, one dot per check and live progress; evidence in two columns (warning signs / looks fine); fixed next steps; an **"Ask about this message"** chat with suggested questions; this week's scam counts; how the checks work; the six scam types with try-it examples; and where to get help (1930, cybercrime.gov.in, Sanchar Saathi).
 
 ## Run locally
 

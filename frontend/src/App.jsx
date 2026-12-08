@@ -1,150 +1,253 @@
-import { useState } from "react";
-
-const LABEL_NAMES = {
-  genuine: "Looks genuine",
-  kyc_update: "Fake KYC update",
-  fake_bank: "Fake bank alert",
-  fake_job: "Fake job offer",
-  lottery: "Fake lottery or prize",
-  parcel: "Fake parcel or courier fee",
-  loan: "Fake loan offer",
-};
-
-// Made-up examples. No real numbers or links.
-const EXAMPLES = [
-  "Dear customer, your SBI account will be blocked today. Update KYC now at sbi-kyc-verify.top/login",
-  "Aapka parcel customs mein ruka hai. Rs 49 fee bharein: bit.ly/parcel-fee",
-  "Hi, are we still meeting for lunch tomorrow at 1?",
-];
+import { useEffect, useRef, useState } from "react";
+import Chat from "./Chat.jsx";
+import Evidence from "./Evidence.jsx";
+import VerdictPanel from "./VerdictPanel.jsx";
+import { CHECK_GROUPS, CHECKS, EXAMPLES, LABELS, SCAM_TYPES } from "./content.js";
+import Icon from "./icons.jsx";
 
 const MAX_CHARS = 2000;
+const reduceMotion = typeof window !== "undefined" &&
+  window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+const STEP_MS = reduceMotion ? 0 : 300;
+const REVEAL_MS = reduceMotion ? 0 : 140;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export default function App() {
   const [text, setText] = useState("");
+  const [phase, setPhase] = useState("idle"); // idle | checking | revealing | done
+  const [progress, setProgress] = useState(0);
+  const [revealed, setRevealed] = useState(0);
   const [result, setResult] = useState(null);
+  const [snippet, setSnippet] = useState("");
   const [error, setError] = useState("");
-  const [loading, setLoading] = useState(false);
+  const [stats, setStats] = useState(null);
+  const inputRef = useRef(null);
+  const resultRef = useRef(null);
+
+  const loadStats = () =>
+    fetch("/api/stats").then((r) => (r.ok ? r.json() : null)).then(setStats).catch(() => {});
+  useEffect(() => { loadStats(); }, []);
 
   async function check(e) {
-    e.preventDefault();
-    if (!text.trim()) return;
-    setLoading(true);
+    e?.preventDefault();
+    const message = text.trim();
+    if (!message || phase === "checking" || phase === "revealing") return;
     setError("");
     setResult(null);
+    setRevealed(0);
+    setProgress(0);
+    setSnippet(message.length > 60 ? message.slice(0, 60) + "…" : message);
+    setPhase("checking");
+
+    // Walk through the check names while the request runs (the last one waits for the AI).
+    let stop = false;
+    const ticker = (async () => {
+      for (let i = 0; i < CHECKS.length - 1 && !stop; i++) {
+        setProgress(i);
+        await sleep(STEP_MS);
+      }
+      if (!stop) setProgress(CHECKS.length - 1);
+    })();
+
     try {
       const res = await fetch("/api/check", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text }),
+        body: JSON.stringify({ text: message }),
       });
       if (!res.ok) {
         const body = await res.json().catch(() => ({}));
         throw new Error(typeof body.detail === "string" ? body.detail : `Request failed (${res.status})`);
       }
-      setResult(await res.json());
+      const data = await res.json();
+      await ticker;
+      stop = true;
+      setResult(data);
+      setPhase("revealing");
+      resultRef.current?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      for (let i = 1; i <= data.signals.length; i++) {
+        setRevealed(i);
+        await sleep(REVEAL_MS);
+      }
+      setPhase("done");
+      loadStats();
     } catch (err) {
+      stop = true;
+      setPhase("idle");
       setError(err.message || "Something went wrong. Please try again.");
-    } finally {
-      setLoading(false);
     }
   }
 
+  function tryExample(example) {
+    setText(example);
+    setPhase("idle");
+    setResult(null);
+    setSnippet("");
+    document.getElementById("check")?.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+    setTimeout(() => inputRef.current?.focus(), 300);
+  }
+
+  const busy = phase === "checking" || phase === "revealing";
+
   return (
-    <main className="page">
-      <header>
-        <h1>Scam Message Checker</h1>
-        <p className="lead">
-          Paste a suspicious SMS or WhatsApp message. Get a verdict, the warning signs and what to do next.
-        </p>
+    <>
+      <header className="topbar">
+        <a href="#check" className="brand"><span className="logo"><Icon name="shield" size={18} /></span>ScamCheck</a>
+        <nav aria-label="Sections">
+          <a href="#check">Check</a>
+          <a href="#how">How it works</a>
+          <a href="#types">Scam types</a>
+          <a href="#help">Get help</a>
+        </nav>
+        <a className="pill helpline" href="tel:1930"><Icon name="phone" size={14} /> Lost money? 1930</a>
       </header>
 
-      <form onSubmit={check} className="card">
-        <label htmlFor="message">Message</label>
-        <textarea
-          id="message"
-          value={text}
-          maxLength={MAX_CHARS}
-          rows={6}
-          placeholder="Paste the message here (English, Hindi or Hinglish)"
-          onChange={(e) => setText(e.target.value)}
-        />
-        <div className="row">
-          <span className="muted">{text.length} / {MAX_CHARS}</span>
-          <button type="submit" disabled={loading || !text.trim()}>
-            {loading ? "Checking…" : "Check message"}
-          </button>
-        </div>
-        <div className="examples">
-          <span className="muted">Try an example:</span>
-          {EXAMPLES.map((ex, i) => (
-            <button type="button" className="link" key={i} onClick={() => { setText(ex); setResult(null); }}>
-              Example {i + 1}
-            </button>
-          ))}
-        </div>
-      </form>
+      <main>
+        <section id="check" className="hero">
+          <div className="hero-left">
+            <h1>Know before<br />you click.</h1>
+            <p className="lead">
+              Paste a suspicious SMS or WhatsApp message. We run {CHECKS.length} checks, show you every one,
+              and you can ask what to do next.
+            </p>
+            <form className="panel composer" onSubmit={check}>
+              <label htmlFor="message" className="sr-only">Message to check</label>
+              <textarea id="message" ref={inputRef} value={text} rows={5} maxLength={MAX_CHARS}
+                        placeholder="Paste the message here: English, हिंदी or Hinglish"
+                        onChange={(e) => setText(e.target.value)}
+                        onKeyDown={(e) => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) check(); }} />
+              <div className="composer-row">
+                <div className="chips">
+                  {EXAMPLES.map((ex) => (
+                    <button type="button" key={ex.label} className="chip" disabled={busy}
+                            onClick={() => tryExample(ex.text)}>{ex.label}</button>
+                  ))}
+                </div>
+                <button type="submit" className="btn" disabled={busy || !text.trim()}>
+                  {busy ? "Checking…" : <>Check message <Icon name="arrow" size={18} /></>}
+                </button>
+              </div>
+            </form>
+            {error && <p className="note err" role="alert">{error}</p>}
+            <p className="trust muted small">No sign-up · Phone numbers, UPI IDs and account digits are masked · {text.length}/{MAX_CHARS}</p>
+          </div>
+          <div className="hero-right" ref={resultRef}>
+            <VerdictPanel phase={phase} progress={progress} revealed={revealed} result={result} snippet={snippet} />
+          </div>
+        </section>
 
-      <section aria-live="polite">
-        {error && <p className="card error" role="alert">{error}</p>}
-        {result && <Result r={result} />}
-      </section>
+        {result && (
+          <>
+            <Evidence signals={result.signals} revealed={revealed} />
+            {phase === "done" && (
+              <section className="next">
+                <div className="panel steps">
+                  <h3>What to do</h3>
+                  <ol>{result.next_steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
+                  {result.verdict === "scam" && (
+                    <a className="callout" href="tel:1930">
+                      <Icon name="phone" /> <span><strong>Lost money or shared details?</strong> Call 1930 now, then your bank.</span>
+                    </a>
+                  )}
+                  <details>
+                    <summary>How we checked</summary>
+                    <p className="muted small">
+                      {result.llm_used ? `AI explanation${result.cached ? " (from cache)" : ""}` : "Rule-based explanation"}
+                      {" · "}{result.latency_ms} ms
+                      {result.tool_calls.length > 0 && " · Tools: " + result.tool_calls.map((t) => t.name).join(", ")}
+                    </p>
+                  </details>
+                </div>
+                <Chat result={result} />
+              </section>
+            )}
+          </>
+        )}
 
-      <footer className="muted">
-        Demo project. Don't paste real account numbers or OTPs. If you've lost money, call <strong>1930</strong> or
-        report at <strong>cybercrime.gov.in</strong>.
+        <section className="stats-strip panel">
+          <div>
+            <span className="eyebrow">This week</span>
+            <p className="stat-big">{stats ? sumValues(stats.last_7_days) : "—"} <span className="muted">messages checked</span></p>
+            {stats?.top_scam_7_days && (
+              <p className="muted small">Most common: <strong>{LABELS[stats.top_scam_7_days].name}</strong></p>
+            )}
+          </div>
+          <Bars counts={stats?.last_7_days} />
+        </section>
+
+        <section id="how" className="section">
+          <h2>{CHECKS.length} checks. Four things we look at.</h2>
+          <div className="groups">
+            {CHECK_GROUPS.map((g) => (
+              <div key={g.title} className="panel group">
+                <div className="group-head">
+                  <span className="group-num">{g.checks.length}</span>
+                  <div><h3>{g.title}</h3><span className="muted small">{g.note}</span></div>
+                </div>
+                <ul>
+                  {g.checks.map(([name, desc]) => (
+                    <li key={name}><strong>{name}</strong><span>{desc}</span></li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="types" className="section">
+          <h2>Six scams we see every day.</h2>
+          <div className="types">
+            {SCAM_TYPES.map((t) => (
+              <div key={t.key} className="panel type">
+                <span className="type-icon"><Icon name={t.icon} /></span>
+                <h3>{LABELS[t.key].name}</h3>
+                <p className="muted">“{t.line}”</p>
+                <button type="button" className="link-btn" disabled={busy} onClick={() => tryExample(t.example)}>
+                  Try an example <Icon name="arrow" size={16} />
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="help" className="section help panel">
+          <div>
+            <h2>Already lost money?</h2>
+            <p className="muted">Act fast. The sooner you report, the better the chance of stopping the payment.</p>
+          </div>
+          <ul className="help-list">
+            <li><a href="tel:1930"><strong>Call 1930</strong></a><span>National Cyber Crime Helpline</span></li>
+            <li><a href="https://cybercrime.gov.in" target="_blank" rel="noreferrer"><strong>cybercrime.gov.in</strong></a><span>File a complaint online</span></li>
+            <li><a href="https://sancharsaathi.gov.in" target="_blank" rel="noreferrer"><strong>Sanchar Saathi (Chakshu)</strong></a><span>Report the fraud SMS, call or WhatsApp</span></li>
+            <li><strong>Your bank</strong><span>Call the number on your card to block it</span></li>
+          </ul>
+        </section>
+      </main>
+
+      <footer className="footer muted small">
+        Student project (TAPMI, AI for Management II). A demo, not a guarantee: when in doubt, don't click, don't pay, and verify with the official source.
       </footer>
-    </main>
+    </>
   );
 }
 
-function Result({ r }) {
-  const scam = r.verdict === "scam";
+function sumValues(obj) {
+  return obj ? Object.values(obj).reduce((a, b) => a + b, 0) : 0;
+}
+
+function Bars({ counts }) {
+  const items = Object.keys(LABELS).filter((k) => k !== "genuine")
+    .map((k) => ({ key: k, n: counts?.[k] ?? 0 }));
+  const max = Math.max(1, ...items.map((i) => i.n));
   return (
-    <div className="card result">
-      <div className={`verdict ${scam ? "scam" : "safe"}`}>
-        <span className="verdict-title">{scam ? "Likely a scam" : "Probably not a scam"}</span>
-        <span>{LABEL_NAMES[r.label] ?? r.label} · {Math.round(r.confidence * 100)}% confidence</span>
-      </div>
-
-      {r.uncertain && (
-        <p className="warning">
-          Our checks don't fully agree on this one. Treat it with caution and don't act on it until you've verified it.
-        </p>
-      )}
-
-      {r.summary && <p>{r.summary}</p>}
-
-      {r.red_flags.length > 0 && (
-        <>
-          <h2>Warning signs</h2>
-          <ul>{r.red_flags.map((f, i) => <li key={i}>{f}</li>)}</ul>
-        </>
-      )}
-
-      <h2>What to do</h2>
-      <ol>{r.next_steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
-
-      <details>
-        <summary>How we checked</summary>
-        <p className="muted">
-          Classifier label: {r.label}
-          {r.llm_used ? ` · Explanation by AI${r.cached ? " (cached)" : ""}` : " · Rule-based explanation"}
-          {r.llm_label && r.llm_label !== r.label ? ` · AI suggested: ${r.llm_label}` : ""}
-          {" · "}{r.latency_ms} ms
-        </p>
-        {r.tool_calls.length > 0 && (
-          <ul className="tools">
-            {r.tool_calls.map((t, i) => (
-              <li key={i}>
-                <code>{t.name}</code>
-                {t.name === "check_url" && t.output?.domain ? ` ${t.output.domain}: ${t.output.risk} risk` : ""}
-                {t.name === "lookup_reports" && t.output?.all_time !== undefined
-                  ? ` ${t.output.scam_type}: ${t.output.all_time} reports so far` : ""}
-              </li>
-            ))}
-          </ul>
-        )}
-      </details>
+    <div className="bars" aria-label="Scam checks this week by type">
+      {items.map((i) => (
+        <div key={i.key} className="bar-row">
+          <span className="bar-label">{LABELS[i.key].short}</span>
+          <span className="bar-track"><span className="bar-fill" style={{ width: `${(i.n / max) * 100}%` }} /></span>
+          <span className="bar-n">{i.n}</span>
+        </div>
+      ))}
     </div>
   );
 }
