@@ -40,7 +40,7 @@ start_app() {
     --log-driver awslogs \
     --log-opt "awslogs-region=$AWS_REGION" \
     --log-opt "awslogs-group=$LOG_GROUP" \
-    --log-opt "awslogs-stream=app-$1" \
+    --log-opt "awslogs-stream=app-${1//:/-}" \
     "$1" >/dev/null
 }
 
