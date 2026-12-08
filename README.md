@@ -139,6 +139,21 @@ Details: `ml/results/comparison.md`. Reproduce: `ml/llm_zero_shot.py` (CloudShel
 
 > All data is synthetic: these scores describe held-out synthetic messages, not real forwarded ones. The test split has 46 scams, so one message moves recall by about 2 points.
 
+## Changes from the one-pager
+
+| One-pager | This build | Why |
+|---|---|---|
+| 6 labels | 7 labels: adds `fake_bank` | The prepared dataset separates fake bank alerts from KYC scams |
+| UCI SMS Spam Collection + Indian examples | 1,011 synthetic English, Hindi and Hinglish messages | The dataset supplied for the project; its report is in `data/raw/` |
+| English DistilBERT, multilingual as a stretch | Multilingual DistilBERT from the start | About 80% of the data is Hindi or Hinglish |
+| 150-200 hand-checked test messages | 101 held-out synthetic messages | Hand-checked set still to be built |
+| ONNX model about 100 MB | 136 MB | Multilingual vocabulary; see Results |
+| CloudFront for the public HTTPS link | Caddy on the server with a Let's Encrypt certificate | The college account's guardrails deny CloudFront |
+| Sarvam translation (22 languages) | Not built: English, Hindi and Hinglish only | The agent already explains and chats in these three, and the classifier only knows these three. Other languages need the incoming message translated before classification, plus reviewed translations of the fixed advice. Future work |
+| AWS Budgets spend alerts | Not available | Denied by the guardrails; cost is checked by hand |
+| Bedrock quota increase before the demo | Not available | Denied by the guardrails; the answer cache and template fallback cover throttling |
+| Mask names before the LLM and database | Numbers, emails, UPI IDs, PAN, Aadhaar and card digits are masked; names are not | Reliable name detection in Hindi and Hinglish needs a separate model |
+
 ## Status
 
 | Step | State |
