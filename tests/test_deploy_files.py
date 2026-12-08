@@ -41,7 +41,8 @@ def test_provision_never_touches_protected_or_tagged_resources():
 
 def test_server_role_can_only_invoke_gpt_oss_20b():
     text = PROVISION.read_text()
-    assert "foundation-model/openai.gpt-oss-20b-1:0" in text
+    assert 'BEDROCK_MODEL="openai.gpt-oss-20b-1:0"' in text
+    assert '"Resource": "arn:aws:bedrock:$REGION::foundation-model/$BEDROCK_MODEL"' in text
     assert '"bedrock:*"' not in text
 
 
