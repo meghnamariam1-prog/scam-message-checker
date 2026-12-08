@@ -28,6 +28,17 @@ Split rules:
 - Messages that are identical after normalisation (case, digits, URLs, punctuation) stay in the same split.
 - Fixed seed, so the split is reproducible.
 
+## Training (Google Colab)
+
+Model: `distilbert-base-multilingual-cased` (134M parameters).
+
+1. Open `ml/train_classifier.ipynb` in Colab (*File → Open notebook → GitHub*, authorise access to this private repo).
+2. *Runtime → Change runtime type → T4 GPU*, then *Runtime → Run all*.
+3. Upload `train.csv`, `validation.csv` and `test.csv` from `data/splits/` when asked.
+4. Download `scam_classifier_artifacts.zip`: int8 ONNX model, tokenizer, `labels.json`, `metrics.json`.
+
+The model file is not committed to Git (see `.gitignore`); it will be stored in S3. Commit `metrics.json` to `ml/results/`.
+
 ## Development
 
 ```bash
@@ -41,8 +52,8 @@ GitHub Actions runs the tests on every push and pull request.
 
 | Step | State |
 |---|---|
-| 1. Repo, data split, tests, CI | In progress |
-| 2. Fine-tune multilingual BERT, export to ONNX | Not started |
+| 1. Repo, data split, tests, CI | Done |
+| 2. Fine-tune multilingual BERT, export to ONNX | Notebook ready; awaiting Colab run |
 | 3. FastAPI agent, tools, React page, Docker | Not started |
 | 4. AWS infrastructure | Not started |
 | 5. Deploy on merge, BERT vs LLM evaluation | Not started |
