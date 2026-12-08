@@ -11,6 +11,7 @@ from pydantic import BaseModel, StringConstraints
 from app.agent import run_agent
 from app.config import Settings
 from app.db import Database
+from app.dburl import resolve_database_url
 
 log = logging.getLogger(__name__)
 _UNSET = object()
@@ -47,7 +48,7 @@ def create_app(classifier=_UNSET, llm=_UNSET, database_url=None, static_dir=None
     app = FastAPI(title="Scam Message Checker", version="0.1.0")
     app.state.classifier = _load_classifier(settings) if classifier is _UNSET else classifier
     app.state.llm = _load_llm(settings) if llm is _UNSET else llm
-    app.state.db = Database(database_url or settings.database_url)
+    app.state.db = Database(database_url or resolve_database_url())
 
     @app.get("/api/health")
     def health(request: Request):

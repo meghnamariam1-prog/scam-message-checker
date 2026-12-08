@@ -11,8 +11,7 @@ FROM python:3.12-slim
 ENV PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
     MODEL_DIR=/app/model \
-    STATIC_DIR=/app/static \
-    DATABASE_URL=sqlite:////tmp/scamcheck.db
+    STATIC_DIR=/app/static
 WORKDIR /app
 
 COPY backend/requirements.txt ./
@@ -22,7 +21,8 @@ COPY backend/app ./app
 COPY --from=web /web/dist ./static
 
 # Run as a non-root user. The model is downloaded from S3 into /app/model at start-up.
-RUN useradd --create-home --uid 10001 appuser && mkdir -p /app/model && chown appuser /app/model
+# In production the database is RDS (DB_SECRET_ARN); without it, a SQLite file in /app.
+RUN useradd --create-home --uid 10001 appuser && mkdir -p /app/model && chown appuser /app /app/model
 USER appuser
 
 EXPOSE 8000

@@ -77,6 +77,28 @@ docker run -p 8000:8000 -v "$PWD/models/run1:/app/model:ro" scam-checker
 
 The image builds the React page and serves it with the API from one container. GitHub Actions runs the tests, builds the image and smoke-tests it on every push.
 
+## Deploying to AWS (Mumbai)
+
+The college account allows CLI work only from **AWS CloudShell** (console login with MFA). Its guardrails also rule out CloudFront, load balancers, Budgets and access keys, so the design is:
+
+| Piece | Setting |
+|---|---|
+| EC2 | `t4g.small` (ARM), 20 GB gp3, Elastic IP, IMDSv2, access through SSM only |
+| HTTPS | Caddy on the server, free Let's Encrypt certificate for `<ip>.sslip.io` |
+| Database | RDS PostgreSQL `db.t4g.micro`, private, single zone, password kept by RDS in Secrets Manager |
+| Model | private S3 bucket, downloaded by the app at start-up |
+| IAM | server role with the `tapmi-boundary` boundary: gpt-oss-20b, model read, DB secret, logs, SSM only |
+| Deploy | CI moves the `deploy` branch after tests and the container check pass on `main`; the server pulls it every minute with a read-only deploy key and rolls back if the new version is unhealthy |
+
+```bash
+# In CloudShell (Actions -> Upload file: infra/provision.sh)
+bash provision.sh                                              # creates everything, prints the deploy key
+bash provision.sh upload-model scam_classifier_artifacts.zip   # after uploading the zip to CloudShell
+bash teardown.sh                                               # removes everything (asks first)
+```
+
+Estimated cost: about $36 per month (EC2 ~$15, RDS ~$18, the rest a few dollars).
+
 ## Status
 
 | Step | State |
@@ -84,5 +106,5 @@ The image builds the React page and serves it with the API from one container. G
 | 1. Repo, data split, tests, CI | Done |
 | 2. Fine-tune multilingual BERT, export to ONNX | Run 1 done (`ml/results/metrics_run1.json`); recall and size fixes pending |
 | 3. FastAPI agent, tools, React page, Docker | Done; Bedrock call not yet tested against AWS |
-| 4. AWS infrastructure | Not started |
+| 4. AWS infrastructure | Scripts ready; not yet run |
 | 5. Deploy on merge, BERT vs LLM evaluation | Not started |

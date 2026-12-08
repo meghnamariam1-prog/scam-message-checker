@@ -60,3 +60,30 @@ jobs:
       - name: Container logs
         if: always()
         run: docker logs app || true
+
+  # After tests and the container check pass on main, point the deploy branch at
+  # this commit. The EC2 server watches that branch (read-only deploy key) and
+  # rebuilds within about a minute. No AWS credentials are stored in GitHub.
+  promote:
+    needs: [test, docker]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: promote-deploy
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Move deploy branch to this commit
+        run: git push --force origin "${GITHUB_SHA}:refs/heads/deploy"
+
+  scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shellcheck deployment scripts
+        run: shellcheck infra/*.sh deploy/*.sh

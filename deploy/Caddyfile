@@ -1,0 +1,17 @@
+# HTTPS with a free, automatic Let's Encrypt certificate.
+# SITE_HOST is the server's IP as a hostname, e.g. 13-200-1-2.sslip.io.
+{$SITE_HOST} {
+	encode gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "no-referrer"
+	}
+	reverse_proxy scamcheck-app:8000
+}
+
+# Fallback: plain HTTP on the IP address, in case the certificate cannot be issued.
+http://{$PUBLIC_IP} {
+	encode gzip
+	reverse_proxy scamcheck-app:8000
+}
