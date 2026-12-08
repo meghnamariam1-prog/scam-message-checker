@@ -1,0 +1,9 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.4
+sqlalchemy==2.0.40
+psycopg[binary]==3.2.7
+boto3==1.38.13
+onnxruntime==1.21.1
+tokenizers==0.21.1
+numpy==2.2.5
