@@ -58,6 +58,15 @@ def test_extract_urls_finds_links_with_and_without_scheme():
     assert urls == ["https://a.example/x", "www.b.example/y"]
 
 
+def test_extract_urls_finds_bare_domains_common_in_scam_sms():
+    urls = extract_urls("शुल्क भरें: bit.ly/3abcd और sbi-kyc.top पर जाएं")
+    assert urls == ["bit.ly/3abcd", "sbi-kyc.top"]
+
+
+def test_extract_urls_ignores_email_domains_and_upi_ids():
+    assert extract_urls("Mail rahul.k@gmail.com or pay job.pay@okaxis") == []
+
+
 # --- get_advice --------------------------------------------------------------
 
 @pytest.mark.parametrize("label", LABELS)

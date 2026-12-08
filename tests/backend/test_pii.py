@@ -42,6 +42,12 @@ def test_keeps_url_domain_and_path_but_drops_query_string():
     assert "user=" not in out and "9876543210" not in out
 
 
+def test_email_is_still_masked_when_bare_domains_are_detected():
+    out = mask_pii("Write to priya.s@gmail.com and visit bit.ly/x?u=9876543210")
+    assert "[EMAIL]" in out and "priya" not in out
+    assert "bit.ly/x" in out and "9876543210" not in out
+
+
 def test_keeps_devanagari_and_hinglish_words():
     text = "आपका खाता बंद हो जाएगा, turant KYC update karein"
     assert mask_pii(text) == text
