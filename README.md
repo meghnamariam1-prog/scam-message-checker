@@ -145,7 +145,7 @@ Details: `ml/results/comparison.md`. Reproduce: `ml/llm_zero_shot.py` (CloudShel
 |---|---|---|
 | 6 labels | 7 labels: adds `fake_bank` | The prepared dataset separates fake bank alerts from KYC scams |
 | UCI SMS Spam Collection + Indian examples | 1,011 synthetic English, Hindi and Hinglish messages | The dataset supplied for the project; its report is in `data/raw/` |
-| English DistilBERT, multilingual as a stretch | Multilingual DistilBERT from the start | About 80% of the data is Hindi or Hinglish |
+| English DistilBERT, multilingual as a stretch | Multilingual DistilBERT from the start | About three quarters of the data (752 of 1,011) is Hindi or Hinglish |
 | 150-200 hand-checked test messages | 101 held-out synthetic messages | Hand-checked set still to be built |
 | ONNX model about 100 MB | 136 MB | Multilingual vocabulary; see Results |
 | CloudFront for the public HTTPS link | Caddy on the server with a Let's Encrypt certificate | The college account's guardrails deny CloudFront |
