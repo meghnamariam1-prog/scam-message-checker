@@ -52,6 +52,16 @@ def test_no_secrets_or_keys_in_deploy_files():
         assert not pattern.search(path.read_text()), path
 
 
+def test_log_stream_name_has_no_colon():
+    # CloudWatch log stream names may not contain ':' or '*'; image tags contain ':'.
+    text = SERVER_DEPLOY.read_text()
+    stream_lines = [l for l in text.splitlines() if "awslogs-stream=" in l]
+    assert stream_lines
+    for line in stream_lines:
+        assert "awslogs-stream=app-$1" not in line
+        assert "//:/-" in line
+
+
 def test_teardown_asks_before_deleting():
     assert "read -r" in TEARDOWN.read_text()
 
