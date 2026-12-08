@@ -1,0 +1,75 @@
+{
+  "created_utc": "2026-12-08T11:36:07+00:00",
+  "model_name": "distilbert-base-multilingual-cased",
+  "parameters_millions": 135.3,
+  "labels": [
+    "genuine",
+    "kyc_update",
+    "fake_bank",
+    "fake_job",
+    "lottery",
+    "parcel",
+    "loan"
+  ],
+  "config": {
+    "seed": 42,
+    "max_len": 128,
+    "epochs": 8,
+    "learning_rate": 3e-05,
+    "batch_size": 16,
+    "loss": "class-weighted cross-entropy (inverse frequency)",
+    "best_epoch_selected_on": "validation macro F1"
+  },
+  "rows": {
+    "train": 809,
+    "validation": 101,
+    "test": 101
+  },
+  "test_class_counts": {
+    "genuine": 55,
+    "kyc_update": 8,
+    "fake_bank": 5,
+    "fake_job": 8,
+    "lottery": 8,
+    "parcel": 9,
+    "loan": 8
+  },
+  "validation": {
+    "eval_loss": 0.31025147438049316,
+    "eval_accuracy": 0.9405940594059405,
+    "eval_macro_f1": 0.9162337662337663
+  },
+  "test_pytorch": {
+    "accuracy": 0.9405940594059405,
+    "macro_f1": 0.9262724426059438,
+    "scam_recall": 0.9565217391304348,
+    "genuine_false_alarm_rate": 0.05454545454545454
+  },
+  "test_onnx_int8": {
+    "accuracy": 0.9207920792079208,
+    "macro_f1": 0.9002698301026759,
+    "scam_recall": 0.9347826086956522,
+    "genuine_false_alarm_rate": 0.07272727272727272
+  },
+  "onnx_pytorch_agreement": 0.9801980198019802,
+  "onnx_size_mb": {
+    "fp32": 541.5,
+    "int8": 135.8
+  },
+  "cpu_latency_colab": {
+    "p50_ms": 42.964143000062904,
+    "p95_ms": 62.67399899979864
+  },
+  "targets_from_one_pager": {
+    "macro_f1": 0.85,
+    "scam_recall": 0.95,
+    "p95_latency_ms": 1000
+  },
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu",
+    "transformers": "5.24.1",
+    "onnxruntime": "1.32.0"
+  },
+  "caveat": "All messages are synthetic. Test scores describe held-out synthetic messages, not real forwarded messages. fake_bank has 5 test examples."
+}
