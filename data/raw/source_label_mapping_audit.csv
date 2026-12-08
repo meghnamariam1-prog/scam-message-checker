@@ -1,0 +1,1069 @@
+﻿source_row_id,source_scam_type,source_binary_label,source_original_label,source_audit_action,language,target_label,disposition,decision_reason
+e2866c10585a,fake_bank_otp,scam,scam,keep,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+8d6a96edfa0d,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+df2f65ba6aed,fake_bank_otp,scam,scam,keep,hinglish,,excluded,Excluded: electricity disconnection scam is outside the seven-class taxonomy.
+f206c8742b08,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: primarily requests KYC/Aadhaar/PAN verification.
+feffa4e96875,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: fake bank KYC verification.
+a2f28cf76633,fake_bank_otp,scam,scam,unreviewed,hinglish,lottery,relabelled,Reclassified: fake lucky-draw prize claim.
+a5ab9c68c77f,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: account reactivation through PAN/KYC.
+4ffbda8d0de3,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+e1c95a13c3ed,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+55923eabd562,fake_bank_otp,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity disconnection scam is outside the seven-class taxonomy.
+59f045c289aa,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+bb986a023799,lottery,scam,scam,keep,hinglish,lottery,included,Direct mapping from source category lottery.
+09a262c03d16,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+799f53d0af78,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+a212884c3a04,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+de4f0ce1b75e,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+78d610bccffe,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+066f9b045366,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+745c6feeb761,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+29b5199ddb72,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: fake SBI KYC/PAN update.
+1e3fa3f46424,fake_bank_otp,scam,scam,unreviewed,hinglish,,excluded,Excluded: generic request to share an OTP; no clear bank/job/KYC/lottery/parcel/loan intent.
+c94bac2849ee,fake_bank_otp,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity disconnection scam is outside the seven-class taxonomy.
+3b65ee8630f3,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+b4dc96640c94,fake_bank_otp,scam,scam,unreviewed,hinglish,parcel,relabelled,Reclassified: courier parcel held; requests delivery OTP.
+ac3542ef695f,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: fake Paytm KYC update.
+2fda6a028da8,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+fc84b6e90e10,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+d0fa92a4ad3c,fake_bank_otp,scam,scam,unreviewed,hinglish,,excluded,Excluded: telecom SIM verification scam is outside the seven-class taxonomy.
+a36cc1e8284a,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+e089d9775e92,lottery,scam,safe,flip,hi,lottery,included,Direct mapping from source category lottery.
+cf4f0906e8fd,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+716c8e1f174c,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+aa8d279980b1,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+b55c6c43d78a,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+b1db4c9121a4,lottery,scam,safe,flip,hi,lottery,included,Direct mapping from source category lottery.
+81aa45c52c64,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+3c55e3d6c5d5,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+d06a5f71408b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5c74896db0c1,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+793ff0ce4406,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+83bf8d63d1d4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f833855a219f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+85a1065e4749,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+5d160cec0ea9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ed026800bc46,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e915e9e2be04,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5ce9fa889e6c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+cebe8f0694c7,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+d7a00a0d94ef,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+dde52a2becf2,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+3ed031204996,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+0eb7a1981d3f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+64f74efa4288,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9d3dc1ae9a02,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a19f5f9ab53d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+39e7b615f395,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+15a8ce2f7574,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2fbe5c62e9de,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+21f6b6368b71,lottery,scam,safe,flip,hinglish,lottery,included,Direct mapping from source category lottery.
+63947aa11226,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+a190babb2e3c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7a9d49863c44,lottery,scam,safe,flip,hinglish,lottery,included,Direct mapping from source category lottery.
+191420dce6ae,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f3ed8dc6a4e2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+281ee81cb2a7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e2370ccb5f23,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+069681ee1da3,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+5051273703bb,fake_kyc,scam,scam,keep,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+b62883562e7a,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+1239ca844bce,fake_kyc,scam,scam,keep,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+80829dddde62,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+663f17043f03,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b4c0af28dcf4,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+6ffe7d92ec33,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+33a3cf4f7142,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2eec0f059259,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3dcc79e1a136,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d39546ff612b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+be562dcccd0f,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+1181c853e04a,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+e62bfe9aef3d,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+42697ff6469f,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+a43672c8ad6b,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+74995f460200,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+d209e3536056,fake_kyc,scam,scam,keep,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+9b089d1de949,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+24329da12023,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+0a9023bc898d,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+290ffc55c1fa,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+30bf16fbb4d8,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+fa76ac5dd2d2,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+4a303f33e433,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+c91e368ae8e7,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+1bdd2e069b90,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+00bebf4caf4b,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+7602e8913b7c,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+ca83c6f2a41b,none,safe,scam,flip,en,genuine,included,Direct mapping from source category none.
+9c2fa3c36aa1,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+9c09a00b050b,fake_bank_otp,scam,scam,unreviewed,en,,excluded,Excluded: Airtel postpaid bill message is outside the seven-class taxonomy.
+0be2fe118321,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+dce48a64bd00,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+da51c4a418a7,none,safe,scam,flip,en,genuine,included,Direct mapping from source category none.
+c36271c3f65a,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+6b9dc513ac21,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+a8b3f53db129,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ad9a95c4b066,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+51c64a2ba3cb,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+bddac0519089,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0528d0bf38e6,unknown,scam,safe,flip,hinglish,,excluded,Excluded: source category is unknown; do not force a label.
+19a1374649e3,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3443040fcc2a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+78e57277d413,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a8c8d5e295fb,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+90d6933f2909,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2adf20041fb3,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+8a9b995ff965,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f4757f79f0ac,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f7e977fbd183,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d1b80115abb1,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+cacd1bee971d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+18b5222cd80b,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+046642121076,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+ca2da6f8cd1b,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+80b671a3c338,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+028daa6484ed,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3edbbb142212,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c755ac017d84,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+9b958ee4bd05,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+88e3be64f3c1,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3adf0f18923f,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+adca25594baf,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+c38a043e303b,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+660cc67741c3,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+0164de66250b,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+13acda760d89,fake_bank_otp,scam,scam,keep,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+94d1b2f24d36,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+3590dc74f428,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+06fe9a271fd8,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+633cdf413c02,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+57413e7deca2,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+9013c5c75c4e,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+9bfb95fad6ea,courier_customs,scam,scam,keep,hi,parcel,included,Direct mapping from source category courier_customs.
+f24f8af35a3c,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+b9e56590c340,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+83fc647ce720,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+0298e11da3a5,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+bcc549a9f885,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+78b903629000,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+e47f194bf8ee,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+c236d16edc8e,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+d0e04fbd67ad,courier_customs,scam,scam,keep,hinglish,parcel,included,Direct mapping from source category courier_customs.
+a7b44fdcb3c2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c827b9cd302d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+4ed7a352d155,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c872a4cb813d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f36c2b4cd36e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f6d3cbfe408d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+bb1b75be02eb,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3c04ed20c0b2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3c9f3023b237,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+66ce7acff36c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ee73e40c9613,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+6d9f2114525e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+236f91408064,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+a557fd6cd909,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d0a4338a7a05,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ba5594346451,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+46c6c294b53d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+020accc72331,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+11ca9b28e57a,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+c9cc26e49d46,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+223f38167480,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+0a50ffd38d50,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+7ce65cca83ec,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+cb9a59e3b46a,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+c7d965ae5de8,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+34e3a850387b,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+70f47629548d,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+78b600a083a1,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+1574659ba0ac,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+5c1932d619cc,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+d1f3d2b0ac79,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+01426a29e90e,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+95635f47840d,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+8b9f421f0c22,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+ba80e0779b97,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+65abf174f474,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b2e9403e7e0a,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+f8921d174f3e,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+47c52a6413b5,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+3c60c6855f44,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+704fd7947e33,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+b9f314021847,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+b000f4669e23,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+4c22a1f1b349,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+a78090baeec0,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+dd2cfb5c3b83,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+54d1b6b3b7ba,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+cc4900cfa313,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+794ffd70e8e9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3a167f2ff774,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3614270be359,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+826f635812fa,job_offer,scam,safe,flip,hinglish,fake_job,included,Direct mapping from source category job_offer.
+28a430a2353d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d9a7e1084c64,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e79b1d902cef,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+8691be971b59,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+6b71d7e15eda,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b39439ec04ec,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+da75bf4f1b40,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+321b14da7997,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+b3f31a3a2807,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+e0882317b3df,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+f2e9ce7e2cd9,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+483c73332da5,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+eabe102dece2,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+f339e7acc9ab,loan_offer,scam,scam,keep,hinglish,loan,included,Direct mapping from source category loan_offer.
+0c27f388a2f1,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+c48d8015c677,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+de0063ebd0a7,fake_kyc,scam,scam,keep,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+7644862c9dc0,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+03398d633f7d,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+0fde59d2c34c,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+c53c70a27a06,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+b02279b26594,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+9a5c3d2c0e6b,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+859b152eab22,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+4727121f917c,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+47f1a971cf01,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+ecda13263212,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+2ca60c907db3,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+37cbb0b002ce,job_offer,scam,scam,keep,en,fake_job,included,Direct mapping from source category job_offer.
+f434b72b6c6b,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+8091aa3fb9dd,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+9e13a808aafc,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+2816eaaeb6dc,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+00d3d2d675e4,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+3823ac4e38cd,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+6b4f03657cd5,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+c89115abf2af,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+04db7f74c5bc,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+05d5722832bd,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+da0bceead8c9,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+e6f429bce7ef,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+1daa65d0583e,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+49e7816f22ff,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+5bb2f6472afa,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+362219bf746c,loan_offer,scam,safe,flip,hi,loan,included,Direct mapping from source category loan_offer.
+613149482098,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+47b61a1084ba,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+0f863fb61f3c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+134dbb8d1d60,job_offer,scam,safe,flip,en,fake_job,included,Direct mapping from source category job_offer.
+04fa031df986,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+64d8bd4cad96,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+ea67942e49b8,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+fafe73d19151,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b56ecf03e7a6,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+d24e444d4546,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+11f59fc468c4,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+8cd0ba1e266f,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+5963fe89c96c,loan_offer,scam,scam,keep,hi,loan,included,Direct mapping from source category loan_offer.
+4b4bad6e4da7,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+442d935a0ac2,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+1a2e649e0204,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+4c7ea82f2bd1,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+029eea436274,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+332fdb4ab531,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+922916168fb7,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+b648bda3e689,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+fbc8f255423f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0d5a4a876f0c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+8192ea88a98d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ab03ebe11e94,fake_kyc,scam,safe,flip,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+2493693c56bd,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0b7541421aca,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+9c8899e9bcdb,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+71eed9c66c94,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+010352f49f5c,fake_kyc,scam,safe,flip,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+b86452f22987,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5c579662c330,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+d539df92fab4,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+cf903cc8ab42,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+6cfc99093e42,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+064fb0f0af42,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+fd579a1f38ca,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+9d79f45f834e,fake_kyc,scam,scam,keep,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+2e5d72761a19,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+b1da48405860,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+dbc62f567f8a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3abe6cf713aa,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+725e9d29f518,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+37c94a2865c5,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+631cd31ccd01,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+0307ffca1b92,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+a3d9f50f3d6e,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+9623fb7ffcbe,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+2a5bbba43f43,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+4c8deefdd453,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+ac5882656b97,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b513f5d712c1,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+f4f6bdd9742d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+97edcb8ba435,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+33604fb8256f,loan_offer,scam,safe,flip,en,loan,included,Direct mapping from source category loan_offer.
+d374f29f2862,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+31a38412dddd,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+fff985326aec,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+9657d9bbb52a,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+476955aa7e88,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+826c3b442f67,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+33ef6556c7b6,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+888df1411e37,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+13c29fb69fef,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+8be072e80bb0,courier_customs,scam,scam,keep,en,parcel,included,Direct mapping from source category courier_customs.
+6402ac252b49,courier_customs,scam,scam,unreviewed,en,parcel,included,Direct mapping from source category courier_customs.
+6c0f4e6a85ed,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c25669d3c1d7,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+a20273785d6e,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c03a3bf2e93d,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+667c7d9a71e4,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+7c3e57b4f3f5,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+1077fe2a441d,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+e410cab51c58,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+22ed2347b171,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+ef4d5c50a667,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+ca3edd6f78d9,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+f051ab2198b6,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+1f0e21ab0f00,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+f7cf8b0c4d48,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+46aafe67c962,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+b311dafebb76,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+ef26c5742b76,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c715cd924c04,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+ee29b2a0167f,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+1fae8a4ec8e1,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+6ef676c33eec,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+70a809a30c2c,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+df922d58dbda,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+c94ca3bbc849,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a4e9e39a44e7,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+508757a75ab0,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+f338e59abe46,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+376b3f02b1c1,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+f2d2bb3456b4,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+46586dced706,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+74f14df0c3e5,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+2a52861d93e5,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+0c41751b03fc,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+d9a380123060,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9bf058b9d248,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+7dab14c1a184,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+dad0e3f6c44e,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+fc0c508bea4b,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+1bb8b53933a9,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+299cde009891,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+084c9c571aee,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a92ce8eb5205,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+33df359300d5,courier_customs,scam,scam,keep,hinglish,parcel,included,Direct mapping from source category courier_customs.
+4da732583fef,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+a796536f4f5d,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+1885632e455e,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+dfad1d7b9970,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+56c6c30d1587,courier_customs,scam,scam,keep,hinglish,parcel,included,Direct mapping from source category courier_customs.
+33dfc1fdafb8,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+677fc879d125,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+cfc0ad174970,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+d6ba523175af,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d97273fc5517,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3ce9e9150aa0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+feedce1e58ca,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ded6b7541a10,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+faeb97d4dcbd,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+70d249f2a966,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+70ac5e6c2f71,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+753d8cdd32b9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+94e95e7823c6,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ea31b7efee3c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+cc84672a6b64,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+9df89e784129,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7484a645dbec,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+246e3c392fcd,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fb8f2a24fff0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d68a6dbc158f,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+7beeffbeceee,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+331a6d39516b,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+f3cf304eab47,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+30d6cb055334,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+40aa43dbc542,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+59bf1d1a4109,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+ff912f30d7f9,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+97bb0722e494,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+f520fbb5d3fc,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+ce85babb6be4,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+3c62a3d07955,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+9e6607b6f46c,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+40586f2f1dea,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+926b213800fb,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+80217415756f,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+426a87fcb902,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d428a197d113,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+1cebbcfb2d31,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0878d5de49a7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+9fbe650f90c8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+1c68f2e4872e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+090499b6d2b0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d3a4c35011b2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+21ac7e90ff22,courier_customs,scam,scam,keep,hi,parcel,included,Direct mapping from source category courier_customs.
+ec03dc7bdb99,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+66a728f170e7,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+4c7ed7216f53,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+e7b3857a706c,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+f77c82d00726,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+5c07c3f2c815,courier_customs,scam,scam,keep,hi,parcel,included,Direct mapping from source category courier_customs.
+5f202ce033e6,courier_customs,scam,scam,unreviewed,hi,parcel,included,Direct mapping from source category courier_customs.
+b0de72da402d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+63bcb50d787f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+1c4e4a3abf20,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c55c5df2df9c,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c335daba09a4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+49ca330a4658,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+2f848048a5b6,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5f2ddb9f9096,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+316e847a58e2,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3fd49ca278c7,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+7e2a2f7deec0,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+88c2b5c627c1,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b380a6b4337a,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+21dd8d87f32b,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+daf421d4e451,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+25c912771ba8,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+185f01d905ee,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+821173fac6d7,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+ff56c49b155b,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+632d507a844b,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+1ca797d276e0,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+a4f5e84d4186,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+788c523034d7,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+ffb7442fc900,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+5bca3f91d1d4,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+56f897fb5e65,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+a7e883608a54,electricity_bill,scam,scam,keep,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+36b63d1fe1e0,electricity_bill,scam,scam,keep,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+7b177702d48e,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+514a0f060f1b,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+c285a0a89bac,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+a92d71355d61,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+a5dae37547bd,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+19b922797e35,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+018b8666471d,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+f15345797db0,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+e5230a0e632a,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+f11fb51ce8ba,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+91252aa536cd,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+22fb23513378,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+7c49a0e6d11f,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+9ad1b94d1ca6,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+4b8ba6b454de,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+77de1f745b81,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+f05d8ade34f7,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+f436f74c3a11,job_offer,scam,scam,unreviewed,en,fake_job,included,Direct mapping from source category job_offer.
+c23fd78b8ba0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+87a2edf825ee,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a67b5d6893fa,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+1ad7b7c4c992,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+71e83c4d2d0a,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+3c7f74933974,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+22e994b0cf32,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+85a89e069a8b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b04a7722d3a3,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+9d2d7c467faf,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7480a48e54c8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+98f1ddac0098,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+559141ce8053,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2583e764f38b,lottery,scam,safe,flip,hinglish,lottery,included,Direct mapping from source category lottery.
+518449282169,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+939af5d5253a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b412265944e1,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+4a8829d0fc67,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9ea042f721e7,fake_bank_otp,scam,safe,flip,en,kyc_update,relabelled,Reclassified: UIDAI/KYC verification; source row was marked flip.
+10e477fcc493,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+ebeb06138eb8,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+4d912055ddc7,fake_bank_otp,scam,safe,flip,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+632ea665629b,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a660f7a9d1f1,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+0d6b2a00b1f1,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9ce53f4638a6,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+cbbe3794a8f1,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e2dcb7e23139,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+07e31207ca06,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+13ee49404eec,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a6ce484ec2c2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+27ce3a5bc5c7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+4ab81d5af9fc,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+47f7bb1d9371,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d1b5bf73e7fd,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0183d0e07222,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+83ff9791d501,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+0b1042948a64,electricity_bill,scam,scam,keep,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+813351e4dcfa,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+30b68812a20e,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+5879c18f4e35,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+d65881fb8387,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+e5f243b67735,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+12f633e8e71f,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+cbcbbf9d9f5e,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+796d01fb73c5,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+78a625e5279d,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+cb0e6172b77f,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+3f6f45660e16,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+5ba269d6eba2,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+95c69913455c,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+6c009eff7df9,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+d59ae578a1da,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+18c52211aca5,fake_bank_otp,scam,scam,keep,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+f6167cb6a0f0,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: fake Paytm KYC update.
+e944e27bf2f6,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+51a7de3a5a34,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+96c224b16636,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+2c2c578bcdc8,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: PAN verification / account suspension.
+facf8752a84c,fake_bank_otp,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill scam is outside the seven-class taxonomy.
+30b2a32f09b4,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: bank re-KYC request.
+66bd11ecef50,fake_bank_otp,scam,scam,unreviewed,hinglish,kyc_update,relabelled,Reclassified: bank re-KYC request.
+96acd6398330,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+70dc36efcf79,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+e7dd8f0d21d2,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+2890cefc49ce,job_offer,scam,scam,keep,hinglish,fake_job,included,Direct mapping from source category job_offer.
+f066103e5d99,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+9dd54d91c64a,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+5978c91b9bdf,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+cfe6395862b3,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+ac1178b15a20,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+f74b36d5d0b6,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+470e8c65b2f3,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+ee42951dd279,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+5389c3d21df2,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+ba74f96f3659,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+f3b0e6a234ab,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+04abb12afeb7,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+32fe6db84673,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+dc03a56d13ea,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a3df8ecf3621,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ade93cec9721,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+66c30e0a5099,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+06d0fceb78ea,unknown,scam,safe,flip,hinglish,,excluded,Excluded: source category is unknown; do not force a label.
+ee5c0a942e34,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+598ccc574af3,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3cf2c093f281,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+9a0ff085a05c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fc39b78857cb,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+880d123bbdfa,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+fa1aca1b8310,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+a60b156ab80f,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+e72a6e578b79,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+85c27ec02c24,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+6ed09298da77,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+28d018a9c8cf,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+59ec1c641d18,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+8e49eca5a2f3,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+8a209a3a5e2b,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+6e91e3daad86,electricity_bill,scam,scam,unreviewed,hi,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+df39d53c3600,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+60343c2f86d9,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+47d06ac1461f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b0cc36eb8cda,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+d25f82084ef3,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+3856de44240a,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a3f04cc2f95c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+e4501ffe7fcc,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+63469c96a186,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+64509c33b674,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+0aea3e986aec,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+fbf80efb6c6b,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+653a0f4d8425,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+1ad0231fac4d,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+9de8e91bcc83,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+f619ff50e9fe,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+9ac19e083409,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+e4ed81afc728,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+2d32f4c357e2,fake_kyc,scam,scam,unreviewed,en,kyc_update,included,Direct mapping from source category fake_kyc.
+56485bdbad06,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+988b7119d03a,loan_offer,scam,scam,keep,en,loan,included,Direct mapping from source category loan_offer.
+155e29c4a75a,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+1395b83b7ba2,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+625f074c61ed,loan_offer,scam,scam,keep,en,loan,included,Direct mapping from source category loan_offer.
+2994fece8779,loan_offer,scam,scam,keep,en,loan,included,Direct mapping from source category loan_offer.
+b29b369e7a6d,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+5a65e6caea5d,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+ee7214a17fa2,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+71e568dea384,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+d6faafa1b88f,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+04c49bb61819,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+f853b47d6b52,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+aa14d7ee064f,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+d3c6cac35c7d,loan_offer,scam,scam,unreviewed,en,loan,included,Direct mapping from source category loan_offer.
+6c33c72dddb1,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+c160eb0d9725,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+b603c28d00a0,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+0fb87526d55b,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+bc2488301a75,lottery,scam,scam,keep,en,lottery,included,Direct mapping from source category lottery.
+c8a24abc44ed,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+730871f48bb9,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+6967c47f38ac,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+31e87848f0b8,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+0d665363e7b4,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+084edad54090,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+40dbca37d77b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2ce64a3a8edf,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d0ea75eac4c9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fc4ff2fe7979,lottery,scam,safe,flip,hinglish,lottery,included,Direct mapping from source category lottery.
+e5dd118a4ba7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+8ae05901353a,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+3f14406d858a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+02712746bb27,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+f2013731d841,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+6b694530c540,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+40cafd324646,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+cded84043d30,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9623aec07aed,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+300e76a13ccb,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+995c3e67a536,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+5231aef77335,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+aa6afdeef996,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+8bd7ca78d27c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+98348cf075a3,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+db7f229efc29,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+6218056bab45,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a46cfc0c267c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+c64d6e3310c2,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a9fa03f7d32c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+daf2303e6658,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+c1e795315ed1,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+78ab362aef11,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+13d0ba7e2578,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+76aed0d1b8b8,electricity_bill,scam,scam,keep,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+50cf0bca9958,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+7eb0450e1037,electricity_bill,scam,scam,keep,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+ff3d72783659,electricity_bill,scam,scam,keep,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3d19a489337d,electricity_bill,scam,scam,unreviewed,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+9f7abca75c80,electricity_bill,scam,scam,keep,en,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+8b6e1a966a77,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+36346f3e6f86,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3b0192d169d7,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+819878a2370e,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+4492ed8efebd,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+5acc5d625c90,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+4871b0a87f77,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+dbd7b449e9e0,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+5a4556d6847e,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+cf2a233415f8,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+79286737951c,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+e24e96c0ee86,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+8b4742e0094e,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+524f220ce78b,job_offer,scam,scam,keep,hinglish,fake_job,included,Direct mapping from source category job_offer.
+83e421f1a925,job_offer,scam,scam,keep,hinglish,fake_job,included,Direct mapping from source category job_offer.
+90261b07a015,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+68737aa8a705,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+cc557292d8b3,job_offer,scam,scam,keep,hinglish,fake_job,included,Direct mapping from source category job_offer.
+4079d03b5427,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+0c3fc4d6e4ae,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+8be40dfabc4f,job_offer,scam,scam,keep,hi,fake_job,included,Direct mapping from source category job_offer.
+2cbd0767c84b,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+3ad64eb2149b,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+12c32207dad8,job_offer,scam,scam,keep,hi,fake_job,included,Direct mapping from source category job_offer.
+d605df5790c6,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+038196a45a2b,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+3d2e59a8eb86,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+be42e9734630,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+dca68ecb3d17,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+0ae53070389e,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+4f39fe6a4a25,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+a6c2ca999109,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+44bd29c06e84,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+5474289aaa24,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+84854ce8ad6f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fa0ba3046921,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+f420b4b5a765,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d3d805406a8b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+98ebbef28c5c,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+d146057d24e5,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+f73b1a3e1de7,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+86ba1315c6ff,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+057c128cf432,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+42883a6d8859,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+77c6444e6ca5,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+56ea279ca925,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+3386e54d337d,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+9640d04c9f56,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+55f55c2b5a5b,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+43ee81db4dfb,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+54a3c67c0f7d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b2bb9f284249,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+c774a8dbef7f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+bf30dfcfd51f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+e77595d36f70,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+892daee11f7b,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+a465f8ff9df9,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+ed1a5768adf7,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+db1981783458,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+0beeec0936eb,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+f41a1c1ace34,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+aa79750a84d9,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+424c3e68cd80,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+e0755ba5c260,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+7cc60928095f,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+f383728477ab,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+d54db6cdd194,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+5f27dcffa15b,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+808562255272,loan_offer,scam,scam,keep,hi,loan,included,Direct mapping from source category loan_offer.
+a90fbe11acc3,loan_offer,scam,scam,unreviewed,hi,loan,included,Direct mapping from source category loan_offer.
+7798d5465bdf,loan_offer,scam,scam,keep,hi,loan,included,Direct mapping from source category loan_offer.
+0c47132b357c,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+becf66240588,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+dd315db1ef2e,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+850c1faef724,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+85a430d2a820,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+64f0d7756ce8,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+153baae2adc0,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+732b0e7eb05d,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+f008cd214017,fake_kyc,scam,scam,unreviewed,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+0246e3b3bc45,fake_kyc,scam,scam,keep,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+7ab4077cf842,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+99cbc1a269a4,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+1ee1b7c90132,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+a3031f462c5e,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+b4691a833950,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+f278b75734ce,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+5dbf5bcc8912,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+8fd1df0f6673,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+6ac595a4c22a,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+f83e9e92e5ca,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+59ca8c69e8bb,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d503ba3939f8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+385369cdbefd,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+e0b433798038,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fdb7b86ac57d,loan_offer,scam,safe,flip,hinglish,loan,included,Direct mapping from source category loan_offer.
+1b6880e81acd,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3e896e625960,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+3176934ecade,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+34fec4f9d0ef,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+fd92c481211d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+aed82a49fb61,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+3a5f4dc2e272,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+54b1d51d980f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b1c5907e793e,loan_offer,scam,safe,flip,en,loan,included,Direct mapping from source category loan_offer.
+8527dd35fb88,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+e443fb69398d,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+83c173c2ea2d,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+c1ee7c58283a,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+acb58a128d0c,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+8f595837c0fc,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+7342bcb56be2,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+e87e6a191e90,loan_offer,scam,scam,keep,hinglish,loan,included,Direct mapping from source category loan_offer.
+8e23bc1178e0,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+87e5bffb3240,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+979b384b6884,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+59b80df44342,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+8c1b346ad9b5,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7e08ae9490e0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3728545f2968,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b9d8f8c9b599,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a89dfb2c65b4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0bcbcb1b626a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5a2798dcc1c9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f5c781829cb6,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0f015a7e2b54,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+6b03fdf52297,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+053553e01af4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e5eaa1e2c3f9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ca808b3bb1de,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+104ee0eea78c,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+123d59a0a4f7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+04459bb1b374,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+df7cd7ab2e8a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b7f5f4a4e851,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+1d237a8b4121,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+83fa865de03d,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+139264d98398,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+baf55a795bf2,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+c6cb6fc8ad07,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+4961c9eddd50,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+982c727da086,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+6888158a0260,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+c28e8e8a01f7,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+368dbb3a56b3,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+088fa343e255,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+b246b6516ac8,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+8f7ea440284a,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+0d5e7340d9d6,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+61f7e5478d99,courier_customs,scam,scam,keep,hinglish,parcel,included,Direct mapping from source category courier_customs.
+e95921e0c727,courier_customs,scam,scam,keep,hinglish,parcel,included,Direct mapping from source category courier_customs.
+24d975ff384d,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+ac43e3852690,courier_customs,scam,scam,unreviewed,hinglish,parcel,included,Direct mapping from source category courier_customs.
+1c6aeb794600,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+88b44e2b6c23,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+65348a17f0f5,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+4768138b3aed,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+3c7001c14322,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+e025fb985b5e,lottery,scam,scam,unreviewed,hi,lottery,included,Direct mapping from source category lottery.
+c337c05070d2,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+042ca567c5fc,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+46c04524e3fd,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+3f6827d21e18,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+c32049d019ed,fake_kyc,scam,scam,unreviewed,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+96442ceb397f,fake_kyc,scam,scam,keep,hi,kyc_update,included,Direct mapping from source category fake_kyc.
+09aafb5f1e87,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5b0b02176244,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+9fc815a9e051,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+94c29e3efa1c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+79e0da3f6286,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+4b643d5f99ea,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0c6aa16708e1,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+7c45c68ebd8e,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+eb693a08211a,job_offer,scam,scam,unreviewed,hi,fake_job,included,Direct mapping from source category job_offer.
+2f267f4e1d1a,job_offer,scam,scam,keep,hi,fake_job,included,Direct mapping from source category job_offer.
+e9956205bc61,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+882567adafb2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+936a0185947f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b4661f8c98da,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5e41eee69a51,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+cbf1733b58e7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3cff7634c66c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f530fdab7703,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d0274ac525f6,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0fe4c5f4f64d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+51a3baa239f0,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+82ee8128e351,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+dec116d784cf,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+dde861558c2b,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+da369ae2d336,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+582efb6f4a52,fake_bank_otp,scam,scam,unreviewed,en,lottery,relabelled,Reclassified: fake cash-reward prize claim.
+a54ffe38b5bf,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+61ed6a226885,fake_bank_otp,scam,scam,unreviewed,en,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+02b84d4c5702,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+5fa81fe771b8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+600ba0b0824c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7f24570f4b77,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+afc52306bd6c,loan_offer,scam,safe,flip,hinglish,loan,included,Direct mapping from source category loan_offer.
+9b3b8551d402,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+1891b206b9c4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+63bca3412728,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+771996d6a79a,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+415397934809,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+cb70e33f92ba,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+10e775071df2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fa77853ec85e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+adc87b69e8ce,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5c8132e545ca,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7a0ab5d0927a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2f91f291a308,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5fada2c1e72a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+bff584ebf519,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+adfd2249d202,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+96e0ee300fc5,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+25a3a78d983a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+4c6bfe465f9a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2b15a902bd19,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c3acde2b0b3b,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c2c6af0a3789,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+8e50e6ece59f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d08476d0864c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0a956f0638eb,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+21852930240d,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+e8a02803163e,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+9b97ce407d36,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+bba3f3c76221,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+31e4ee280b87,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+1eda78d2f5f7,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+d1d398d33a56,none,safe,safe,unreviewed,hi,genuine,included,Direct mapping from source category none.
+a9c27f912d1a,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+ee8fc4a379f7,none,safe,safe,keep,hi,genuine,included,Direct mapping from source category none.
+258d4e32283a,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+21057f0a81b0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5316c1899dd0,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+b8fe4743650b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f7201188fcea,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+673137ddec18,electricity_bill,scam,safe,flip,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+f5c1eee3ac3f,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+ef3ea846c95e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+270fd8dc19ed,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+faa97437bfe3,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+5b82818ab3dd,fake_bank_otp,scam,scam,keep,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+01221e7ccc6c,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+2d3fee6e86cb,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+c5bd817caff5,fake_bank_otp,scam,scam,unreviewed,hi,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+3dcd7e045113,fake_bank_otp,scam,scam,keep,hi,,excluded,Excluded: generic mobile-recharge OTP message; no clear bank scam intent.
+929fa07ae000,fake_bank_otp,scam,scam,unreviewed,hi,,excluded,Excluded: phone-bill payment message is outside the seven-class taxonomy.
+14ddfe99887f,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+22f2f87863c0,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+5ecdb6ffd3c4,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+9a83d157a3f0,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+2504cc89d80d,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+d633bc56ee40,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+8a67c1f506b3,loan_offer,scam,scam,keep,hinglish,loan,included,Direct mapping from source category loan_offer.
+dcf279a682fa,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+ee84373e8e3b,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3115b8ed6ca6,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+1d37ac0e77e4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+57aadab21f03,fake_kyc,scam,safe,flip,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+897611e3968d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+f5a5cb67d5fd,fake_kyc,scam,safe,flip,hinglish,kyc_update,included,Direct mapping from source category fake_kyc.
+cb4cdf8a409c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+952d16466e9c,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+21048b985c96,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+ae2030051c56,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7e508868591e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0f07f4c8f927,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c8d491216a71,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+a60e603f29a0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3cc0825267ad,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+111e1d751f66,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b5c98adb6646,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d2ef860d5c72,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+3a013f74fd4b,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+19da7195b5dd,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+7c4faccfe5cd,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+0efb42ef5291,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+fede086c0823,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+76d4001e6da7,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+ab2c956cdc6d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+7307df24c1c0,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5829a0f3f59a,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+71a9c73cd0b8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+098e11b09393,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+144c063eff0e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+fc96c3e98c05,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a2a09ad9adde,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b71bbd11e883,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+21d4d8a61111,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+06f960483890,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+43502cb9234b,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+9a2f6a940826,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+001f2751d0ae,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+53c8f86b4e61,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+8f41d81a5494,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+cff693383cee,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+5a9e6c46c5e6,lottery,scam,scam,unreviewed,en,lottery,included,Direct mapping from source category lottery.
+937b0259982e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+837ed4df2af4,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+0f5fbfb2a771,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5531253cf0d8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+af2067dc7fd9,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+77d003bf5fa7,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a7b855d0a1e5,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+eac193f7d2ff,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+72ce9135a54f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+b7a36633976c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+5e9022aeef5d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+983dd152cdec,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+38f0a0d7f3a7,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+222270815281,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+14fae4ceef57,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+12ab16089d7f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+835985848409,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c41de7020285,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+85ebf732b723,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7598999e1bf7,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2a0fa36b47c8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+4d7e0c2fc0b5,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+454944c47cb8,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+909b289e3b25,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a53ca5204190,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+252dc5c194a5,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+0ef64e8ecea7,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+dc321dd25c6e,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+63a182fd7174,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+7b6a87ba604a,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+2f78702be4db,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+14fa60276f0d,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+8fea68038cae,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+10227273f797,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c9e7bff0a6af,electricity_bill,scam,scam,keep,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+70ee69c21b6b,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+f1251f079c29,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+ae8618d7f1f5,electricity_bill,scam,scam,keep,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+79daacb726a5,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+541e4b0207a9,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+5592d36d1705,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+75640d53cfc2,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+3d89fe4c70b9,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+1ec73108e21f,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c0f76c2f785d,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+e055a24d57a1,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+c83786b891b4,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+4582567416b8,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+e464e7c76bd5,electricity_bill,scam,scam,unreviewed,hinglish,,excluded,Excluded: electricity-bill category is outside the seven-class taxonomy.
+a5603a59a54d,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+048b2d8c9f2f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+4d6fdbba8394,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9c53c9df06ed,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+a3823636e6fc,none,safe,safe,keep,en,genuine,included,Direct mapping from source category none.
+2b2a3054c70c,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+ccfcf34072c4,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+9c0ddbad10f8,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+60e4c66fbe7e,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+bb1ab8bcc89f,none,safe,safe,unreviewed,en,genuine,included,Direct mapping from source category none.
+792035dde3b2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+442c519401e2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+5e0668face39,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+423613866911,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+c83e0f5f3b0e,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a71d09fe8795,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+57d38fc11357,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b470e2e1a621,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+f740ad319af4,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+9fd06a0e8a02,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e5a38c3c37e8,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+abeb945591c3,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+17d586839c57,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+8ce22887ffb1,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2b92331ce3fc,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+b90896a9ae58,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+132df4340a20,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+e4de7d0fa134,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+643e946a91df,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+78b7d21df92d,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+718ec9b07a00,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+456a8962b70f,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+d87fbe469b9f,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+284037ece7ed,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+fde8041eccc4,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+0e555da431b4,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+5a5001c28774,fake_bank_otp,scam,scam,unreviewed,hinglish,,excluded,Excluded: Airtel postpaid bill message is outside the seven-class taxonomy.
+ef41897269cd,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+f6a375906300,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+0b04f94f0091,fake_bank_otp,scam,scam,keep,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+3a16400cffaf,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+92679bd4fe49,fake_bank_otp,scam,scam,unreviewed,hinglish,fake_bank,included,Retained as fake_bank: bank / digital-payment impersonation or credential/OTP theft intent.
+850712713f0f,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+1ad6088dab6c,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+81fa8e6d2625,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+d455c7e67026,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+cd459ffed098,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+58ab2692ae52,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+5e833b78adda,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+dd8ec89208ad,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+dfb7106ea5dd,lottery,scam,scam,unreviewed,hinglish,lottery,included,Direct mapping from source category lottery.
+36676aec8ec8,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+6af540426892,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+de1d025a5ec3,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+3b40db1da110,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+b97f4512fbc9,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+ef6d7b754c79,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+2d6fccb805df,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+f96fe29fbb3a,loan_offer,scam,scam,unreviewed,hinglish,loan,included,Direct mapping from source category loan_offer.
+4906485715cf,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+f706a48061d3,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+9a687b14d554,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+189acc2c10c2,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+f5c9ee6692e8,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+e31aa6250f2e,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+bbcfa63c2399,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+157a6260ec14,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+b2bd3724e81b,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+dd19d4cc048a,job_offer,scam,scam,unreviewed,hinglish,fake_job,included,Direct mapping from source category job_offer.
+1c8591ac6012,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+343213a5fa41,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7da0aeb23c49,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+3333ad420d03,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a9c5d3267837,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+80ee257612a2,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+a0cc8f96a447,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+be6006411bba,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2aec1da0b3ee,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+7dc004693e4b,job_offer,scam,safe,flip,hinglish,fake_job,included,Direct mapping from source category job_offer.
+b122b94301c5,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+83967ac187fc,job_offer,scam,safe,flip,hinglish,fake_job,included,Direct mapping from source category job_offer.
+44e9aca2a064,none,safe,safe,keep,hinglish,genuine,included,Direct mapping from source category none.
+6051153b5ab5,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.
+2baf278b1dcf,none,safe,safe,unreviewed,hinglish,genuine,included,Direct mapping from source category none.

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Models and large artefacts (stored in S3, not Git)
+*.onnx
+*.bin
+*.safetensors
+models/
+checkpoints/
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+
+# Node / front end
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
