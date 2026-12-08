@@ -58,6 +58,22 @@ def test_each_check_is_stored_and_counted_in_stats(client):
     assert stats["by_label"]["genuine"] == 1
 
 
+def test_check_returns_named_signals_and_verdict_scale(client):
+    body = client.post("/api/check", json={"text": MSG}).json()
+    assert len(body["signals"]) == 8
+    assert body["scale"]["key"] in ("safe", "probably_fine", "careful", "likely_scam", "scam")
+    assert 0 <= body["scale"]["step"] <= 4
+
+
+def test_stats_include_last_7_days_and_top_scam(client):
+    client.post("/api/check", json={"text": MSG})
+    client.post("/api/check", json={"text": "You won a lottery prize"})
+    client.post("/api/check", json={"text": "Your KYC expires today"})
+    stats = client.get("/api/stats").json()
+    assert stats["last_7_days"]["lottery"] == 2
+    assert stats["top_scam_7_days"] == "lottery"
+
+
 def test_lookup_reports_tool_sees_previous_checks(llm):
     app = create_app(classifier=FakeClassifier(), llm=llm, database_url="sqlite://")
     with TestClient(app) as c:
