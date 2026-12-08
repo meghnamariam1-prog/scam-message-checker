@@ -54,7 +54,7 @@ jobs:
           test "$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' \
                  -d '{"text":"hello"}' http://localhost:8000/api/check)" = "503"
           # The React page is served from the same container.
-          curl -fs http://localhost:8000/ | grep -q "Scam Message Checker"
+          curl -fs http://localhost:8000/ | grep -q "<title>ScamCheck"
           echo "Smoke test passed"
 
       - name: Container logs
