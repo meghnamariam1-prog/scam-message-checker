@@ -12,6 +12,7 @@ class Settings:
     bedrock_model_id: str
     aws_region: str
     static_dir: str
+    genuine_threshold: float
 
     @classmethod
     def from_env(cls):
@@ -23,4 +24,6 @@ class Settings:
             bedrock_model_id=os.getenv("BEDROCK_MODEL_ID", "openai.gpt-oss-20b-1:0"),
             aws_region=os.getenv("AWS_REGION", "ap-south-1"),
             static_dir=os.getenv("STATIC_DIR", "static"),
+            # Chosen on the validation split by ml/tune_threshold.py (ml/results/threshold_run1.json).
+            genuine_threshold=float(os.getenv("GENUINE_THRESHOLD", "0.58")),
         )

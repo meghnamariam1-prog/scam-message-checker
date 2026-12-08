@@ -1,0 +1,496 @@
+{
+  "model_dir": "models/run1",
+  "rule": "genuine only if P(genuine) >= threshold, else most likely scam type",
+  "selection": "lowest threshold with validation scam recall >= 0.95, best macro F1",
+  "recall_target": 0.95,
+  "chosen_threshold": 0.58,
+  "validation": {
+    "before": {
+      "accuracy": 0.9208,
+      "macro_f1": 0.9003,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0545,
+      "missed_scams": 3,
+      "false_alarms": 3
+    },
+    "after": {
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    }
+  },
+  "test": {
+    "before": {
+      "accuracy": 0.9406,
+      "macro_f1": 0.923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0545,
+      "missed_scams": 2,
+      "false_alarms": 3
+    },
+    "after": {
+      "accuracy": 0.9307,
+      "macro_f1": 0.9141,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0727,
+      "missed_scams": 2,
+      "false_alarms": 4
+    }
+  },
+  "validation_grid": [
+    {
+      "threshold": 0.5,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.51,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.52,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.53,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.54,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.55,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.56,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.57,
+      "accuracy": 0.901,
+      "macro_f1": 0.8811,
+      "scam_recall": 0.9348,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 3,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.58,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.59,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.61,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.62,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.63,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.64,
+      "accuracy": 0.9109,
+      "macro_f1": 0.8923,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.0909,
+      "missed_scams": 2,
+      "false_alarms": 5
+    },
+    {
+      "threshold": 0.65,
+      "accuracy": 0.901,
+      "macro_f1": 0.8818,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1091,
+      "missed_scams": 2,
+      "false_alarms": 6
+    },
+    {
+      "threshold": 0.66,
+      "accuracy": 0.901,
+      "macro_f1": 0.8818,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1091,
+      "missed_scams": 2,
+      "false_alarms": 6
+    },
+    {
+      "threshold": 0.67,
+      "accuracy": 0.901,
+      "macro_f1": 0.8818,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1091,
+      "missed_scams": 2,
+      "false_alarms": 6
+    },
+    {
+      "threshold": 0.68,
+      "accuracy": 0.901,
+      "macro_f1": 0.8818,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1091,
+      "missed_scams": 2,
+      "false_alarms": 6
+    },
+    {
+      "threshold": 0.69,
+      "accuracy": 0.901,
+      "macro_f1": 0.8818,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1091,
+      "missed_scams": 2,
+      "false_alarms": 6
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.901,
+      "macro_f1": 0.8818,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1091,
+      "missed_scams": 2,
+      "false_alarms": 6
+    },
+    {
+      "threshold": 0.71,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.72,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.73,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.74,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.75,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.76,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.77,
+      "accuracy": 0.8911,
+      "macro_f1": 0.875,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1273,
+      "missed_scams": 2,
+      "false_alarms": 7
+    },
+    {
+      "threshold": 0.78,
+      "accuracy": 0.8713,
+      "macro_f1": 0.8563,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1636,
+      "missed_scams": 2,
+      "false_alarms": 9
+    },
+    {
+      "threshold": 0.79,
+      "accuracy": 0.8713,
+      "macro_f1": 0.8563,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1636,
+      "missed_scams": 2,
+      "false_alarms": 9
+    },
+    {
+      "threshold": 0.8,
+      "accuracy": 0.8713,
+      "macro_f1": 0.8563,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1636,
+      "missed_scams": 2,
+      "false_alarms": 9
+    },
+    {
+      "threshold": 0.81,
+      "accuracy": 0.8713,
+      "macro_f1": 0.8563,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1636,
+      "missed_scams": 2,
+      "false_alarms": 9
+    },
+    {
+      "threshold": 0.82,
+      "accuracy": 0.8713,
+      "macro_f1": 0.8563,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1636,
+      "missed_scams": 2,
+      "false_alarms": 9
+    },
+    {
+      "threshold": 0.83,
+      "accuracy": 0.8614,
+      "macro_f1": 0.8469,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1818,
+      "missed_scams": 2,
+      "false_alarms": 10
+    },
+    {
+      "threshold": 0.84,
+      "accuracy": 0.8614,
+      "macro_f1": 0.8469,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1818,
+      "missed_scams": 2,
+      "false_alarms": 10
+    },
+    {
+      "threshold": 0.85,
+      "accuracy": 0.8614,
+      "macro_f1": 0.8469,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1818,
+      "missed_scams": 2,
+      "false_alarms": 10
+    },
+    {
+      "threshold": 0.86,
+      "accuracy": 0.8614,
+      "macro_f1": 0.8469,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.1818,
+      "missed_scams": 2,
+      "false_alarms": 10
+    },
+    {
+      "threshold": 0.87,
+      "accuracy": 0.8515,
+      "macro_f1": 0.8385,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.2,
+      "missed_scams": 2,
+      "false_alarms": 11
+    },
+    {
+      "threshold": 0.88,
+      "accuracy": 0.8416,
+      "macro_f1": 0.8304,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.2182,
+      "missed_scams": 2,
+      "false_alarms": 12
+    },
+    {
+      "threshold": 0.89,
+      "accuracy": 0.8416,
+      "macro_f1": 0.8304,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.2182,
+      "missed_scams": 2,
+      "false_alarms": 12
+    },
+    {
+      "threshold": 0.9,
+      "accuracy": 0.8317,
+      "macro_f1": 0.8212,
+      "scam_recall": 0.9565,
+      "genuine_false_alarm_rate": 0.2364,
+      "missed_scams": 2,
+      "false_alarms": 13
+    },
+    {
+      "threshold": 0.91,
+      "accuracy": 0.8416,
+      "macro_f1": 0.8313,
+      "scam_recall": 0.9783,
+      "genuine_false_alarm_rate": 0.2364,
+      "missed_scams": 1,
+      "false_alarms": 13
+    },
+    {
+      "threshold": 0.92,
+      "accuracy": 0.8317,
+      "macro_f1": 0.8229,
+      "scam_recall": 0.9783,
+      "genuine_false_alarm_rate": 0.2545,
+      "missed_scams": 1,
+      "false_alarms": 14
+    },
+    {
+      "threshold": 0.93,
+      "accuracy": 0.8119,
+      "macro_f1": 0.8074,
+      "scam_recall": 0.9783,
+      "genuine_false_alarm_rate": 0.2909,
+      "missed_scams": 1,
+      "false_alarms": 16
+    },
+    {
+      "threshold": 0.94,
+      "accuracy": 0.802,
+      "macro_f1": 0.8007,
+      "scam_recall": 0.9783,
+      "genuine_false_alarm_rate": 0.3091,
+      "missed_scams": 1,
+      "false_alarms": 17
+    },
+    {
+      "threshold": 0.95,
+      "accuracy": 0.7723,
+      "macro_f1": 0.7852,
+      "scam_recall": 1.0,
+      "genuine_false_alarm_rate": 0.3818,
+      "missed_scams": 0,
+      "false_alarms": 21
+    },
+    {
+      "threshold": 0.96,
+      "accuracy": 0.6634,
+      "macro_f1": 0.7057,
+      "scam_recall": 1.0,
+      "genuine_false_alarm_rate": 0.5818,
+      "missed_scams": 0,
+      "false_alarms": 32
+    },
+    {
+      "threshold": 0.97,
+      "accuracy": 0.4653,
+      "macro_f1": 0.5799,
+      "scam_recall": 1.0,
+      "genuine_false_alarm_rate": 0.9455,
+      "missed_scams": 0,
+      "false_alarms": 52
+    },
+    {
+      "threshold": 0.98,
+      "accuracy": 0.4356,
+      "macro_f1": 0.5606,
+      "scam_recall": 1.0,
+      "genuine_false_alarm_rate": 1.0,
+      "missed_scams": 0,
+      "false_alarms": 55
+    },
+    {
+      "threshold": 0.99,
+      "accuracy": 0.4356,
+      "macro_f1": 0.5606,
+      "scam_recall": 1.0,
+      "genuine_false_alarm_rate": 1.0,
+      "missed_scams": 0,
+      "false_alarms": 55
+    }
+  ],
+  "caveat": "Synthetic data; 46 scam messages per split, so one message moves recall by ~2 points."
+}

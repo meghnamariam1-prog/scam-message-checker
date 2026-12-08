@@ -10,6 +10,16 @@ from app.labels import LABELS
 MAX_LEN = 128
 
 
+def decide(probs: dict, genuine_threshold: float) -> str:
+    """Pick the label. 'genuine' only if the model is at least ``genuine_threshold`` sure;
+    otherwise the most likely scam type. A missed scam costs more than a false alarm."""
+    label = max(probs, key=probs.get)
+    if label == "genuine" and probs["genuine"] < genuine_threshold:
+        scams = {l: p for l, p in probs.items() if l != "genuine"}
+        label = max(scams, key=scams.get)
+    return label
+
+
 def softmax(logits):
     z = logits - logits.max(axis=-1, keepdims=True)
     e = np.exp(z)
@@ -17,10 +27,11 @@ def softmax(logits):
 
 
 class OnnxClassifier:
-    def __init__(self, session, tokenizer, labels):
+    def __init__(self, session, tokenizer, labels, genuine_threshold: float = 0.0):
         self.session = session
         self.tokenizer = tokenizer
         self.labels = list(labels)
+        self.genuine_threshold = genuine_threshold
 
     @staticmethod
     def check_labels(path) -> list:
@@ -30,7 +41,7 @@ class OnnxClassifier:
         return labels
 
     @classmethod
-    def from_dir(cls, model_dir, threads: int = 2):
+    def from_dir(cls, model_dir, threads: int = 2, genuine_threshold: float = 0.0):
         import onnxruntime as ort
         from tokenizers import Tokenizer
 
@@ -43,7 +54,7 @@ class OnnxClassifier:
         opts.intra_op_num_threads = threads
         session = ort.InferenceSession(str(model_dir / "model_int8.onnx"), opts,
                                        providers=["CPUExecutionProvider"])
-        return cls(session, tokenizer, labels)
+        return cls(session, tokenizer, labels, genuine_threshold)
 
     def predict(self, text: str):
         enc = self.tokenizer.encode(text)
@@ -51,5 +62,5 @@ class OnnxClassifier:
                  "attention_mask": np.array([enc.attention_mask], dtype=np.int64)}
         logits = self.session.run(["logits"], feeds)[0]
         probs = softmax(logits.astype(np.float64))[0]
-        label = self.labels[int(probs.argmax())]
-        return label, {l: float(p) for l, p in zip(self.labels, probs)}
+        p = {l: float(v) for l, v in zip(self.labels, probs)}
+        return decide(p, self.genuine_threshold), p

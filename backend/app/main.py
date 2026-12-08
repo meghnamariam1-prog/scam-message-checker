@@ -43,7 +43,8 @@ def _load_classifier(settings: Settings):
     try:
         if not model_present(settings.model_dir) and settings.model_s3_uri:
             download_model(settings.model_s3_uri, settings.model_dir, settings.aws_region)
-        return OnnxClassifier.from_dir(settings.model_dir)
+        return OnnxClassifier.from_dir(settings.model_dir,
+                                       genuine_threshold=settings.genuine_threshold)
     except Exception:
         log.exception("Classifier not loaded from %s", settings.model_dir)
         return None
