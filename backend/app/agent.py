@@ -18,6 +18,7 @@ import time
 from app.labels import DESCRIPTIONS, LABELS
 from app.language import detect_language
 from app.pii import mask_pii
+from app.signals import MONEY, PRIZE, SECRETS, URGENCY, has_any, compute_signals, verdict_scale
 from app.tools import TOOL_SPECS, check_url, extract_urls, get_advice, run_tool
 
 log = logging.getLogger(__name__)
@@ -104,23 +105,16 @@ def _ask_llm(masked, label, confidence, language, urls, llm, db, tool_calls):
     return None
 
 
-_URGENCY = ("today", "immediately", "urgent", "within 24", "expire", "blocked", "suspend",
-            "turant", "aaj", "abhi", "तुरंत", "आज", "बंद")
-_MONEY = ("pay", "fee", "deposit", "₹", "rs ", "rs.", "inr", "paise", "शुल्क", "भुगतान")
-_SECRETS = ("otp", "pin", "cvv", "password")
-_PRIZE = ("won", "winner", "lottery", "prize", "reward", "jeeta", "jeete", "इनाम", "जीत")
-
-
 def _rule_flags(masked: str, label: str, url_checks: list) -> list:
     low = masked.lower()
     flags = []
-    if any(w in low for w in _URGENCY):
+    if has_any(low, URGENCY):
         flags.append("Creates urgency or threatens to block something")
-    if any(w in low for w in _PRIZE):
+    if has_any(low, PRIZE):
         flags.append("Promises a prize or reward")
-    if any(w in low for w in _MONEY):
+    if has_any(low, MONEY):
         flags.append("Asks for money or mentions a fee")
-    if any(w in low for w in _SECRETS):
+    if has_any(low, SECRETS):
         flags.append("Mentions an OTP, PIN or password")
     if "[PHONE]" in masked:
         flags.append("Asks you to call or message a phone number")
@@ -158,8 +152,8 @@ def run_agent(text: str, classifier, llm, db) -> dict:
                          getattr(llm, "model_id", "unknown"))
 
     llm_used = explanation is not None
+    url_checks = [check_url(u) for u in urls]
     if not llm_used:
-        url_checks = [check_url(u) for u in urls]
         tool_calls = tool_calls + [{"name": "check_url", "input": {"url": u}, "output": c}
                                    for u, c in zip(urls, url_checks)]
         explanation = {
@@ -171,6 +165,10 @@ def run_agent(text: str, classifier, llm, db) -> dict:
 
     llm_label = explanation.get("llm_label")
     uncertain = confidence < UNCERTAIN_BELOW or (llm_label is not None and llm_label != label)
+    signals = compute_signals(masked, label, confidence, url_checks, llm_used, llm_label,
+                              explanation["summary"])
+    scale = verdict_scale(label, confidence, uncertain,
+                          sum(s["status"] == "reacted" for s in signals))
 
     result = {
         "label": label,
@@ -186,6 +184,8 @@ def run_agent(text: str, classifier, llm, db) -> dict:
         "summary": explanation["summary"],
         "next_steps": get_advice(label, language)["steps"],
         "tool_calls": tool_calls,
+        "signals": signals,
+        "scale": scale,
     }
     latency_ms = (time.perf_counter() - started) * 1000
     result["check_id"] = db.add_check(

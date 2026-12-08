@@ -18,10 +18,12 @@ class BedrockLLM:
                           retries={"max_attempts": 3, "mode": "standard"}))
 
     def converse(self, system: str, messages: list, tools: list) -> dict:
-        return self.client.converse(
+        kwargs = dict(
             modelId=self.model_id,
             system=[{"text": system}],
             messages=messages,
-            toolConfig={"tools": tools},
             inferenceConfig={"maxTokens": self.max_tokens, "temperature": 0.2},
         )
+        if tools:  # Bedrock rejects an empty tool list
+            kwargs["toolConfig"] = {"tools": tools}
+        return self.client.converse(**kwargs)

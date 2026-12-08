@@ -97,6 +97,15 @@ class Database:
         counts.update({label: n for label, n in rows})
         return counts
 
+    def counts_since(self, days: int) -> dict:
+        since = _now() - timedelta(days=days)
+        with Session(self.engine) as s:
+            rows = s.execute(select(Check.label, func.count())
+                             .where(Check.created_at >= since).group_by(Check.label)).all()
+        counts = {l: 0 for l in LABELS}
+        counts.update({label: n for label, n in rows})
+        return counts
+
     def report_counts(self, label: str, days: int = 30) -> dict:
         since = _now() - timedelta(days=days)
         with Session(self.engine) as s:

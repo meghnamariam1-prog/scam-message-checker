@@ -2,13 +2,14 @@
 
 import logging
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, List, Literal
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, StringConstraints
+from pydantic import BaseModel, Field, StringConstraints
 
 from app.agent import run_agent
+from app.chat import run_chat
 from app.config import Settings
 from app.db import Database
 from app.dburl import resolve_database_url
@@ -21,6 +22,18 @@ MAX_TEXT_CHARS = 2000
 class CheckRequest(BaseModel):
     text: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1,
                                            max_length=MAX_TEXT_CHARS)]
+
+
+class ChatTurn(BaseModel):
+    role: Literal["user", "assistant"]
+    content: Annotated[str, StringConstraints(max_length=1500)]
+
+
+class ChatRequest(BaseModel):
+    check_id: int
+    question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1,
+                                               max_length=500)]
+    history: Annotated[List[ChatTurn], Field(max_length=20)] = []
 
 
 def _load_classifier(settings: Settings):
@@ -63,10 +76,24 @@ def create_app(classifier=_UNSET, llm=_UNSET, database_url=None, static_dir=None
             raise HTTPException(503, "Classifier model is not loaded")
         return run_agent(body.text, s.classifier, s.llm, s.db)
 
+    @app.post("/api/chat")
+    def chat(body: ChatRequest, request: Request):
+        s = request.app.state
+        check_row = s.db.get_check(body.check_id)
+        if check_row is None:
+            raise HTTPException(404, "Check not found")
+        history = [t.model_dump() for t in body.history]
+        return run_chat(check_row, body.question, history, s.llm)
+
     @app.get("/api/stats")
     def stats(request: Request):
-        by_label = request.app.state.db.counts_by_label()
-        return {"total_checks": sum(by_label.values()), "by_label": by_label}
+        db = request.app.state.db
+        by_label = db.counts_by_label()
+        week = db.counts_since(7)
+        scams = {l: n for l, n in week.items() if l != "genuine" and n > 0}
+        return {"total_checks": sum(by_label.values()), "by_label": by_label,
+                "last_7_days": week,
+                "top_scam_7_days": max(scams, key=scams.get) if scams else None}
 
     static = Path(static_dir or settings.static_dir)
     if static.is_dir():
