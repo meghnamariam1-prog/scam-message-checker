@@ -1,0 +1,39 @@
+{
+  "test_rows": 101,
+  "test_scam_rows": 46,
+  "classifier": {
+    "model": "distilbert-base-multilingual-cased, fine-tuned, int8 ONNX",
+    "genuine_threshold": 0.58,
+    "accuracy": 0.9307,
+    "macro_f1": 0.9141,
+    "scam_recall": 0.9565,
+    "genuine_false_alarm_rate": 0.0727,
+    "invalid_answers": 0,
+    "latency": {
+      "p50_ms": 11.1,
+      "p95_ms": 16.2,
+      "mean_ms": 11.8
+    },
+    "latency_measured_on": "x86_64 CPU, 2 threads, one message at a time"
+  },
+  "llm_zero_shot": {
+    "model": "openai.gpt-oss-20b-1:0 on Amazon Bedrock (ap-south-1), no examples",
+    "accuracy": 0.7525,
+    "macro_f1": 0.7658,
+    "scam_recall": 1.0,
+    "genuine_false_alarm_rate": 0.3818,
+    "invalid_answers": 1,
+    "latency": {
+      "p50_ms": 229.6,
+      "p95_ms": 371.5,
+      "mean_ms": 244.4
+    },
+    "latency_measured_on": "CloudShell in ap-south-1, one Bedrock call per message",
+    "mean_tokens_per_message": {
+      "input": 238,
+      "output": 88
+    }
+  },
+  "agreement": 0.7822,
+  "caveat": "Synthetic test set (101 messages, 46 scams); one message moves recall by about 2 points."
+}

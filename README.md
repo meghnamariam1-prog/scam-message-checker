@@ -105,12 +105,46 @@ bash teardown.sh                                               # removes everyth
 
 Estimated cost: about $36 per month (EC2 ~$15, RDS ~$18, the rest a few dollars).
 
+## Results
+
+### Classifier vs gpt-oss-20b zero-shot (test split, 101 messages)
+
+| Measure | Fine-tuned classifier | gpt-oss-20b zero-shot |
+|---|---:|---:|
+| Accuracy | 0.931 | 0.752 |
+| Macro F1 | 0.914 | 0.766 |
+| Scam recall | 0.957 | 1.000 |
+| Genuine marked as scam | 7.3% | 38.2% |
+| Time per message, median | 11 ms | 230 ms |
+| Time per message, p95 | 16 ms | 372 ms |
+
+**Production choice:** use the fine-tuned classifier for the verdict. It is more accurate (macro F1 0.91 vs 0.77), wrongly flags far fewer real messages (7% vs 38%), is about 20 times faster, and costs nothing per message. gpt-oss-20b is kept for explaining the red flags, and a disagreement between the two marks the result as uncertain.
+
+Details: `ml/results/comparison.md`. Reproduce: `ml/llm_zero_shot.py` (CloudShell) then `python ml/compare.py ml/results/llm_zero_shot_predictions.csv`.
+
+### Against the one-pager targets
+
+| Target | Result | Met? |
+|---|---|---|
+| Macro F1 >= 0.85 | 0.914 (deployed model, test split) | Yes |
+| Scam recall >= 0.95 | 0.957 | Yes |
+| p95 latency < 1 s (classifier path) | 16 ms | Yes |
+| ONNX model about 100 MB | 136 MB | No: see below |
+
+**Threshold.** A message is called genuine only if the classifier is at least 58% sure; otherwise it gets the most likely scam type. The threshold was chosen on the validation split only (`ml/tune_threshold.py`), lifting validation scam recall from 0.935 to 0.957 at the cost of two more false alarms. On test it left recall unchanged and added one false alarm.
+
+**Batched vs per-message scores.** The Colab notebook scored test messages in padded batches of 32 and reported macro F1 0.900 and recall 0.935 for the int8 model. One message at a time, as the app runs it, the same model scores 0.923 and 0.957 before the threshold. Dynamic int8 quantisation is slightly sensitive to padding, so the per-message numbers are the ones that describe production.
+
+**Model size.** The int8 model is 136 MB instead of about 100 MB because about 92 MB of it is the multilingual vocabulary, which is what lets one model read English, Hindi in Devanagari and Hinglish. It still loads in under a second and labels a message in about 11 ms on a laptop CPU, so we kept the vocabulary rather than trim it and risk Hindi accuracy.
+
+> All data is synthetic: these scores describe held-out synthetic messages, not real forwarded ones. The test split has 46 scams, so one message moves recall by about 2 points.
+
 ## Status
 
 | Step | State |
 |---|---|
 | 1. Repo, data split, tests, CI | Done |
-| 2. Fine-tune multilingual BERT, export to ONNX | Run 1 done (`ml/results/metrics_run1.json`); recall and size fixes pending |
+| 2. Fine-tune multilingual BERT, export to ONNX | Done; recall target met with a validation-tuned threshold; size trade-off documented |
 | 3. FastAPI agent, tools, React page, Docker | Done; tested end to end with gpt-oss-20b on Bedrock |
 | 4. AWS infrastructure | Live at https://13-126-219-153.sslip.io (Mumbai) |
-| 5. Deploy on merge, BERT vs LLM evaluation | Deploy on merge working; evaluation not started |
+| 5. Deploy on merge, BERT vs LLM evaluation | Done (see Results) |

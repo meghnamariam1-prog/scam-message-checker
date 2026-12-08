@@ -1,0 +1,102 @@
+message_id,target_label,raw_answer,latency_ms,input_tokens,output_tokens
+29b5199ddb72,kyc_update,"{""label"":""kyc_update""}",269.3,238,95
+aa8d279980b1,genuine,"{""label"":""genuine""}",383.9,230,170
+85a1065e4749,genuine,"{""label"":""fake_bank""}",220.8,249,44
+e915e9e2be04,genuine,"{""label"":""genuine""}",209.8,235,41
+191420dce6ae,genuine,"{""label"":""genuine""}",249.8,239,55
+069681ee1da3,kyc_update,"{""label"": ""kyc_update""}",249.2,227,91
+c91e368ae8e7,fake_job,"{""label"":""fake_job""}",226.8,253,43
+1bdd2e069b90,fake_job,"{""label"": ""fake_job""}",257.0,248,75
+da51c4a418a7,genuine,"{""label"":""fake_bank""}",209.1,221,48
+f7e977fbd183,genuine,"{""label"":""parcel""}",367.7,240,149
+d1b80115abb1,genuine,"{""label"":""parcel""}",248.7,227,96
+9bfb95fad6ea,parcel,"{""label"":""parcel""}",194.5,246,42
+b9e56590c340,parcel,"{""label"":""parcel""}",293.0,231,104
+c827b9cd302d,genuine,"{""label"":""fake_bank""}",231.7,239,44
+f36c2b4cd36e,genuine,,803.2,233,500
+223f38167480,parcel,"{""label"":""parcel""}",200.7,249,46
+34e3a850387b,parcel,"{""label"":""parcel""}",235.2,246,71
+01426a29e90e,fake_job,"{""label"":""fake_job""}",310.2,248,150
+b9f314021847,lottery,"{""label"":""lottery""}",251.2,263,87
+54d1b6b3b7ba,lottery,"{""label"":""lottery""}",225.9,237,91
+826f635812fa,fake_job,"{""label"":""kyc_update""}",329.8,230,151
+321b14da7997,loan,"{""label"": ""loan""}",295.0,231,132
+859b152eab22,genuine,"{""label"":""fake_bank""}",285.7,255,97
+4727121f917c,genuine,"{""label"":""genuine""}",238.4,238,92
+8091aa3fb9dd,fake_job,"{""label"":""fake_job""}",235.0,260,92
+04db7f74c5bc,genuine,"{""label"":""genuine""}",313.1,233,131
+47b61a1084ba,genuine,"{""label"":""genuine""}",467.6,230,245
+922916168fb7,kyc_update,"{""label"":""fake_bank""}",215.9,246,54
+fbc8f255423f,genuine,"{""label"":""kyc_update""}",212.1,249,50
+010352f49f5c,kyc_update,"{""label"":""kyc_update""}",236.3,233,92
+cf903cc8ab42,kyc_update,"{""label"":""kyc_update""}",207.5,228,76
+2a5bbba43f43,genuine,"{""label"":""kyc_update""}",277.0,234,98
+22ed2347b171,kyc_update,"{""label"":""kyc_update""}",293.7,257,136
+9bf058b9d248,genuine,"{""label"":""parcel""}",315.0,236,139
+ded6b7541a10,genuine,"{""label"":""genuine""}",236.3,225,101
+ea31b7efee3c,genuine,"{""label"":""parcel""}",285.0,240,84
+246e3c392fcd,genuine,"{""label"": ""parcel""}",238.0,224,89
+d3a4c35011b2,genuine,"{""label"":""kyc_update""}",249.4,234,91
+5f202ce033e6,parcel,"{""label"":""parcel""}",220.4,229,74
+1c4e4a3abf20,genuine,"{""label"":""genuine""}",250.8,235,87
+185f01d905ee,genuine,"{""label"":""genuine""}",305.7,229,150
+4b8ba6b454de,fake_job,"{""label"": ""fake_job""}",208.6,239,87
+87a2edf825ee,genuine,"{""label"":""genuine""}",251.6,235,95
+9d2d7c467faf,genuine,"{""label"":""genuine""}",575.9,221,307
+7480a48e54c8,genuine,"{""label"":""genuine""}",164.3,228,42
+9ce53f4638a6,genuine,"{""label"":""genuine""}",332.6,230,133
+cbbe3794a8f1,genuine,"{""label"":""genuine""}",258.2,235,97
+47f7bb1d9371,genuine,"{""label"": ""genuine""}",305.2,231,143
+5ba269d6eba2,fake_bank,"{""label"":""fake_bank""}",207.7,248,54
+f6167cb6a0f0,kyc_update,"{""label"":""kyc_update""}",158.9,239,39
+ac1178b15a20,parcel,"{""label"":""parcel""}",198.3,250,39
+dc03a56d13ea,genuine,"{""label"":""genuine""}",267.8,225,71
+880d123bbdfa,genuine,"{""label"":""genuine""}",573.0,236,236
+60343c2f86d9,genuine,"{""label"":""genuine""}",223.4,221,51
+47d06ac1461f,genuine,"{""label"":""fake_job""}",187.9,230,80
+0aea3e986aec,kyc_update,"{""label"":""fake_bank""}",213.8,240,68
+56485bdbad06,loan,"{""label"": ""loan""}",170.7,250,76
+aa14d7ee064f,loan,"{""label"":""loan""}",128.6,230,32
+bc2488301a75,lottery,"{""label"": ""lottery""}",244.7,251,111
+31e87848f0b8,lottery,"{""label"":""lottery""}",107.5,252,33
+c64d6e3310c2,genuine,"{""label"":""genuine""}",228.4,220,85
+a9fa03f7d32c,genuine,"{""label"":""genuine""}",371.5,230,87
+cc557292d8b3,fake_job,"{""label"":""fake_job""}",243.2,236,83
+d3d805406a8b,genuine,"{""label"":""genuine""}",201.7,239,100
+55f55c2b5a5b,genuine,"{""label"":""genuine""}",142.1,226,60
+0beeec0936eb,parcel,"{""label"":""parcel""}",208.5,231,89
+424c3e68cd80,parcel,"{""label"":""parcel""}",227.0,231,75
+5f27dcffa15b,loan,"{""label"": ""loan""}",228.9,248,62
+5dbf5bcc8912,lottery,"{""label"":""lottery""}",217.0,249,52
+6ac595a4c22a,lottery,"{""label"":""lottery""}",238.2,236,82
+59ca8c69e8bb,genuine,"{""label"":""fake_bank""}",275.2,234,81
+e443fb69398d,loan,"{""label"": ""loan""}",141.0,257,46
+8c1b346ad9b5,genuine,"{""label"":""genuine""}",120.5,233,40
+7e08ae9490e0,genuine,"{""label"":""genuine""}",162.6,240,42
+0d5e7340d9d6,parcel,"{""label"":""parcel""}",229.6,244,66
+e025fb985b5e,lottery,"{""label"":""lottery""}",244.6,258,95
+9fc815a9e051,genuine,"{""label"":""genuine""}",193.5,222,42
+94c29e3efa1c,genuine,"{""label"":""parcel""}",236.3,229,94
+0c6aa16708e1,fake_job,"{""label"":""fake_job""}",193.4,271,50
+e9956205bc61,genuine,"{""label"":""kyc_update""}",180.0,242,38
+da369ae2d336,fake_bank,"{""label"":""fake_bank""}",179.1,226,38
+afc52306bd6c,loan,"{""label"":""fake_bank""}",152.8,240,52
+96e0ee300fc5,genuine,"{""label"":""genuine""}",340.3,229,79
+e8a02803163e,genuine,"{""label"":""genuine""}",252.2,227,79
+ee8fc4a379f7,genuine,"{""label"": ""loan""}",172.2,239,95
+01221e7ccc6c,fake_bank,"{""label"":""fake_bank""}",193.9,231,78
+21048b985c96,genuine,"{""label"":""kyc_update""}",187.0,236,89
+19da7195b5dd,genuine,"{""label"":""genuine""}",235.2,227,92
+7c4faccfe5cd,genuine,"{""label"":""genuine""}",169.5,235,39
+a7b855d0a1e5,genuine,"{""label"":""genuine""}",190.1,244,41
+b7a36633976c,genuine,"{""label"":""genuine""}",160.2,235,45
+0ef64e8ecea7,loan,"{""label"": ""loan""}",196.9,251,47
+dc321dd25c6e,loan,"{""label"": ""loan""}",147.2,246,54
+4d6fdbba8394,genuine,"{""label"":""genuine""}",252.5,233,40
+132df4340a20,genuine,"{""label"":""parcel""}",265.5,246,92
+643e946a91df,genuine,"{""label"":""genuine""}",174.3,226,76
+456a8962b70f,genuine,"{""label"":""genuine""}",205.7,217,51
+284037ece7ed,fake_bank,"{""label"":""fake_bank""}",175.1,237,81
+92679bd4fe49,fake_bank,"{""label"":""fake_bank""}",248.7,224,73
+1ad6088dab6c,lottery,"{""label"":""lottery""}",221.3,241,91
+1c8591ac6012,genuine,"{""label"":""fake_bank""}",154.3,260,42
