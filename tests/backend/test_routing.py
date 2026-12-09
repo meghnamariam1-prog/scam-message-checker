@@ -157,3 +157,20 @@ def test_repeat_message_reuses_the_cached_route_and_label():
     assert second["label"] == first["label"]
     assert second["translation"] == TRANSLATION
     assert second["tool_calls"] == first["tool_calls"]
+
+
+def test_gpt_oss_format_tokens_in_tool_names_are_removed():
+    # Seen live: gpt-oss-20b on Bedrock sometimes appends "<|channel|>commentary".
+    clf = FakeClassifier("kyc_update")
+    llm = FakeLLM([
+        tool_use("detect_language<|channel|>commentary", {}, "a"),
+        tool_use("classify_message<|channel|>commentary", {"source": "original"}, "b"),
+        final_answer(["x"]),
+    ])
+    result = run_agent(EN_MSG, clf, llm, make_db())
+
+    assert [c["name"] for c in result["tool_calls"]] == ["detect_language", "classify_message"]
+    assert all("error" not in c["output"] for c in result["tool_calls"])
+    # The cleaned name is what goes back to Bedrock in the conversation history.
+    assert "<|" not in str(llm.requests[-1]["messages"])
+    assert result["llm_used"] is True
