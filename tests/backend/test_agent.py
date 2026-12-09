@@ -33,7 +33,9 @@ def test_llm_tool_calls_are_executed_and_logged():
     result = run_agent(KYC_MSG, FakeClassifier("kyc_update"), llm, make_db())
 
     names = [c["name"] for c in result["tool_calls"]]
-    assert names == ["check_url", "lookup_reports"]
+    # This agent skipped classify_message, so the app ran BERT itself afterwards.
+    assert names == ["check_url", "lookup_reports", "classify_message"]
+    assert [c["by"] for c in result["tool_calls"]] == ["agent", "agent", "app"]
     assert result["tool_calls"][0]["output"]["risk"] == "high"
     # The tool result was sent back to the LLM in the next request.
     last_user = llm.requests[-1]["messages"][-1]

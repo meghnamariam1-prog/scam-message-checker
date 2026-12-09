@@ -215,3 +215,6 @@ summary { cursor: pointer; color: var(--accent); font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+.trace { margin: 8px 0 0; padding-left: 20px; line-height: 1.6; overflow-wrap: anywhere; }
+.trace code { font-size: 0.95em; }

@@ -154,8 +154,29 @@ export default function App() {
                     <p className="muted small">
                       {result.llm_used ? `AI explanation${result.cached ? " (from cache)" : ""}` : "Rule-based explanation"}
                       {" · "}{result.latency_ms} ms
-                      {result.tool_calls.length > 0 && " · Tools: " + result.tool_calls.map((t) => t.name).join(", ")}
+                      {" · "}Message in {result.message_language.name}
+                      {result.translation && <> · translated to English before classifying</>}
                     </p>
+                    {result.translation && (
+                      <p className="muted small"><strong>Translation:</strong> {result.translation}</p>
+                    )}
+                    <ol className="trace small">
+                      {result.tool_calls.map((t, i) => (
+                        <li key={i}>
+                          <code>{t.name}</code>
+                          {t.input?.source && ` (${t.input.source})`}
+                          {t.input?.url && ` (${t.input.url})`}
+                          {t.input?.scam_type && ` (${t.input.scam_type})`}
+                          <span className="muted">
+                            {" · "}{t.by === "app" ? "run by the app" : "chosen by the AI agent"}
+                            {t.output?.error ? ` · error: ${t.output.error}` : ""}
+                            {t.name === "detect_language" && t.output?.name && ` · ${t.output.name}, ${t.output.bert_supported ? "classifier knows it" : "classifier not trained on it"}`}
+                            {t.name === "classify_message" && t.output?.label && ` · ${t.output.label} (${Math.round(t.output.confidence * 100)}%)`}
+                            {t.name === "check_url" && t.output?.risk && ` · ${t.output.risk} risk`}
+                          </span>
+                        </li>
+                      ))}
+                    </ol>
                   </details>
                 </div>
                 <Chat result={result} />

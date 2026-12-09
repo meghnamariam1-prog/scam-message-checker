@@ -3,8 +3,8 @@
 An agent that tells a person, in seconds, whether a forwarded SMS or WhatsApp message is a scam, which kind, and what to do next.
 
 - **Classifier:** multilingual BERT, fine-tuned on 7 classes, exported to ONNX and run with onnxruntime.
-- **Agent:** an LLM on Amazon Bedrock explains red flags and calls tools (`check_url`, `lookup_reports`, `get_advice`).
-- **Stack:** FastAPI + React (Vite) in one Docker container on Amazon EC2, Amazon RDS for PostgreSQL, CloudFront, region `ap-south-1`. Code and CI on GitHub.
+- **Agent:** gpt-oss-20b on Amazon Bedrock decides which tools to call: it detects the language, translates if the classifier doesn't know it, runs the classifier, checks links and explains the red flags.
+- **Stack:** FastAPI + React (Vite) in one Docker container on Amazon EC2, Amazon RDS for PostgreSQL, Caddy for HTTPS, region `ap-south-1`. Code and CI on GitHub.
 
 ## Labels
 
@@ -43,16 +43,21 @@ The model file is not committed to Git (see `.gitignore`); it will be stored in 
 
 `POST /api/check {"text": "..."}`
 
-1. The ONNX classifier labels the original text (about 10 ms on a CPU).
-2. Phone numbers, emails, UPI IDs, PAN, Aadhaar, card and account digits are masked. Money amounts and link domains are kept.
-3. If this message was explained before, the cached explanation is reused (no LLM call).
-4. Otherwise the LLM (gpt-oss-20b on Bedrock) lists red flags, calling tools when needed:
+1. Phone numbers, emails, UPI IDs, PAN, Aadhaar, card and account digits are masked. Money amounts and link domains are kept. Only masked text ever leaves the server.
+2. If this message was checked before, the cached result is reused (no LLM call).
+3. Otherwise the LLM agent (gpt-oss-20b on Bedrock, Converse API with tool use) decides which tools to call. The LLM only asks for a tool by name; the server runs it and sends the result back.
+   - `detect_language`: the language and script, and whether the classifier was trained on it (English, Hindi, Hinglish)
+   - `translate_to_english`: a separate gpt-oss-20b call, used only when the classifier doesn't know the language
+   - `classify_message`: the fine-tuned BERT on this server, on the `original` text or the `translation`
    - `check_url`: rule-based link check; never opens the link
    - `lookup_reports`: how often this scam type has been checked
    - `get_advice`: the fixed advice, so the LLM doesn't contradict it
+4. If the agent never classifies the message, the app runs the classifier itself. Every step is logged as chosen by the agent or run by the app, and shown under "How we checked".
 5. Next steps always come from fixed templates in English, Hindi or Hinglish, never from the LLM.
-6. If the LLM is off or fails, rule-based red flags are used. If the classifier and LLM disagree, or confidence is below 60%, the result is marked uncertain.
+6. If the LLM is off or fails, the app runs the steps itself and uses rule-based red flags. If the classifier and LLM disagree, or confidence is below 60%, the result is marked uncertain.
 7. Every check is stored (masked text, label, tool calls) for tracing and scam-trend counts.
+
+Why the routing matters: without translation, the classifier labels a Tamil KYC scam as genuine (67%), because it never saw Tamil in training. The agent sees `bert_supported: false`, translates first, and classifies the English text instead.
 
 Other endpoints: `POST /api/chat` (follow-up questions about a check), `GET /api/stats`, `GET /api/health`.
 
@@ -149,7 +154,7 @@ Details: `ml/results/comparison.md`. Reproduce: `ml/llm_zero_shot.py` (CloudShel
 | 150-200 hand-checked test messages | 101 held-out synthetic messages | Hand-checked set still to be built |
 | ONNX model about 100 MB | 136 MB | Multilingual vocabulary; see Results |
 | CloudFront for the public HTTPS link | Caddy on the server with a Let's Encrypt certificate | The college account's guardrails deny CloudFront |
-| Sarvam translation (22 languages) | Not built: English, Hindi and Hinglish only | The agent already explains and chats in these three, and the classifier only knows these three. Other languages need the incoming message translated before classification, plus reviewed translations of the fixed advice. Future work |
+| Sarvam translation (22 languages) | The agent translates with gpt-oss-20b on Bedrock when the classifier doesn't know the language | Keeps everything inside the college AWS account, with no extra key. Advice and replies stay in English, Hindi or Hinglish; reviewed advice in more languages is future work |
 | AWS Budgets spend alerts | Not available | Denied by the guardrails; cost is checked by hand |
 | Bedrock quota increase before the demo | Not available | Denied by the guardrails; the answer cache and template fallback cover throttling |
 | Mask names before the LLM and database | Numbers, emails, UPI IDs, PAN, Aadhaar and card digits are masked; names are not | Reliable name detection in Hindi and Hinglish needs a separate model |
