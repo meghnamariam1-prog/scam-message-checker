@@ -76,6 +76,16 @@ def _parse_answer(text: str):
             "llm_label": llm_label if llm_label in LABELS else None}
 
 
+def _clean_block(block):
+    """gpt-oss sometimes leaks its format tokens into tool names, e.g.
+    "check_url<|channel|>commentary". Keep the real name, also in the history."""
+    if "toolUse" in block and "<|" in block["toolUse"].get("name", ""):
+        use = dict(block["toolUse"])
+        use["name"] = use["name"].split("<|", 1)[0].strip()
+        return {"toolUse": use}
+    return block
+
+
 def _ask_llm(ctx, language, urls, tool_calls):
     system = SYSTEM_PROMPT.format(
         language=LANGUAGE_NAMES[language],
@@ -88,7 +98,7 @@ def _ask_llm(ctx, language, urls, tool_calls):
         response = ctx.llm.converse(system, messages, TOOL_SPECS)
         message = response["output"]["message"]
         # Keep only text and tool-use blocks in the history we send back.
-        content = [b for b in message["content"] if "text" in b or "toolUse" in b]
+        content = [_clean_block(b) for b in message["content"] if "text" in b or "toolUse" in b]
         messages.append({"role": "assistant", "content": content})
 
         if response.get("stopReason") != "tool_use":
