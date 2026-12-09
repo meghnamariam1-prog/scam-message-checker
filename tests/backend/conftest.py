@@ -40,6 +40,11 @@ def final_answer(red_flags, summary="Looks like a scam.", llm_label="kyc_update"
         {"text": extra_text + body}]}}}
 
 
+def text_answer(text):
+    return {"stopReason": "end_turn", "output": {"message": {"role": "assistant", "content": [
+        {"text": text}]}}}
+
+
 class FakeLLM:
     """Replays scripted Bedrock Converse responses and records every request."""
 
