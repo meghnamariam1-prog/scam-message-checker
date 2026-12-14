@@ -67,11 +67,21 @@ def fallback_answer(label, language):
     return "\n".join(lines)
 
 
+def _usage(response):
+    """Tokens Bedrock reported for this answer (for cost)."""
+    if response is None:
+        return {"calls": 0, "input_tokens": 0, "output_tokens": 0}
+    u = response.get("usage") or {}
+    return {"calls": 1, "input_tokens": int(u.get("inputTokens", 0)),
+            "output_tokens": int(u.get("outputTokens", 0))}
+
+
 def run_chat(check: dict, question: str, history: list, llm) -> dict:
     language = check["language"]
     label = check["label"]
     if llm is None:
-        return {"answer": fallback_answer(label, language), "llm_used": False}
+        return {"answer": fallback_answer(label, language), "llm_used": False,
+                "llm_usage": _usage(None)}
 
     steps = get_advice(label, language)["steps"]
     system = SYSTEM.format(
@@ -83,6 +93,7 @@ def run_chat(check: dict, question: str, history: list, llm) -> dict:
     messages = _clean_history(history) + [
         {"role": "user", "content": [{"text": mask_pii(question.strip())}]}]
 
+    response = None
     try:
         response = llm.converse(system, messages, [])
         blocks = response["output"]["message"]["content"]
@@ -91,5 +102,7 @@ def run_chat(check: dict, question: str, history: list, llm) -> dict:
         log.exception("chat LLM call failed; using fixed advice")
         answer = ""
     if not answer:
-        return {"answer": fallback_answer(label, language), "llm_used": False}
-    return {"answer": answer[:MAX_ANSWER_CHARS], "llm_used": True}
+        return {"answer": fallback_answer(label, language), "llm_used": False,
+                "llm_usage": _usage(response)}
+    return {"answer": answer[:MAX_ANSWER_CHARS], "llm_used": True,
+            "llm_usage": _usage(response)}

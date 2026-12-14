@@ -11,7 +11,7 @@ The LLM only asks for a tool by name; this server runs it and sends the result b
 """
 
 import ipaddress
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Optional
 from urllib.parse import urlsplit
 
@@ -37,6 +37,15 @@ class AgentContext:
     llm: Any = None
     translation: Optional[str] = None
     classification: Optional[dict] = None
+    usage: dict = field(default_factory=lambda: {"calls": 0, "input_tokens": 0,
+                                                 "output_tokens": 0})
+
+    def add_usage(self, response: dict) -> None:
+        """Count one Bedrock call and the tokens it reported (for cost)."""
+        u = response.get("usage") or {}
+        self.usage["calls"] += 1
+        self.usage["input_tokens"] += int(u.get("inputTokens", 0))
+        self.usage["output_tokens"] += int(u.get("outputTokens", 0))
 
 SHORTENERS = {
     "bit.ly", "tinyurl.com", "t.co", "cutt.ly", "rb.gy", "is.gd", "goo.gl", "ow.ly",
@@ -158,6 +167,7 @@ def translate_to_english(ctx: AgentContext) -> dict:
         response = ctx.llm.converse(TRANSLATE_PROMPT, messages, [])
     except Exception as e:  # Bedrock error: tell the agent, let it classify the original
         return {"error": f"Translation failed ({type(e).__name__})"}
+    ctx.add_usage(response)
     content = response["output"]["message"]["content"]
     text = "".join(b.get("text", "") for b in content).strip()[:MAX_TRANSLATION_CHARS]
     if not text:

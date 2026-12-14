@@ -96,6 +96,7 @@ def _ask_llm(ctx, language, urls, tool_calls):
 
     for round_no in range(MAX_TOOL_ROUNDS + 1):
         response = ctx.llm.converse(system, messages, TOOL_SPECS)
+        ctx.add_usage(response)
         message = response["output"]["message"]
         # Keep only text and tool-use blocks in the history we send back.
         content = [_clean_block(b) for b in message["content"] if "text" in b or "toolUse" in b]
@@ -220,6 +221,7 @@ def run_agent(text: str, classifier, llm, db) -> dict:
         "message_language": language_info(masked),
         "translation": ctx.translation,
         "classified": ctx.classification["source"],
+        "llm_usage": ctx.usage,             # this check only; 0 when served from the cache
         "red_flags": explanation["red_flags"],
         "summary": explanation["summary"],
         "next_steps": get_advice(label, language)["steps"],
